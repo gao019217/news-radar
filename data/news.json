@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T14:59:44.839Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T20:42:41.581Z",
+  "date": "2026-12-03",
   "total": 87,
   "sections": [
     {
@@ -8,80 +8,76 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
-          "url": "https://www.ithome.com/1/035/353.htm",
+          "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+          "url": "https://www.ithome.com/1/036/051.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:29:02.000Z",
-          "desc": "<p data-vmark=\"5c3d\">IT之家 12 月 1 日消息，2026 年 11 月汽车销量 / 交付数据现已陆续公布。比亚迪单月销量重回 50 万辆，<strong>以 500,170 辆的成绩继续稳坐头把交椅</strong",
+          "time": "2026-12-02T17:16:49.000Z",
+          "desc": "<p data-vmark=\"0000\">IT之家 12 月 3 日消息，谷歌正式推出 <strong>Gemini 4 Live</strong> 与 <strong>Gemini 4 Live Translate</strong>，两款",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
-          "url": "https://www.ithome.com/1/035/352.htm",
+          "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+          "url": "https://www.ithome.com/1/036/049.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:28:56.000Z",
-          "desc": "<p data-vmark=\"f1cf\">科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。</p><p data-vmark=\"98ce\">今日上下水版按下方步骤下单，仅需 ",
+          "time": "2026-12-02T16:15:43.000Z",
+          "desc": "<p data-vmark=\"a7d6\">IT之家 12 月 3 日消息，华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。</p><p style=\"text-align: center;\" da",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
-          "url": "https://www.ithome.com/1/035/348.htm",
+          "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+          "url": "https://www.ithome.com/1/036/048.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:27:20.000Z",
-          "desc": "<p data-vmark=\"f61b\">IT之家 12 月 1 日消息，梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。</p><p data-vmark=\"cb3d\">IT之家了解到，奔驰和 Meta",
+          "time": "2026-12-02T15:55:58.000Z",
+          "desc": "<p data-vmark=\"0118\">IT之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。</p><p data-vmark=\"27b6\" st",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
+          "url": "https://www.ithome.com/1/036/047.htm",
+          "source": "IT之家",
+          "time": "2026-12-02T15:36:23.000Z",
+          "desc": "<p data-vmark=\"5190\">IT之家 12 月 2 日消息，在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。</p><p s",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+          "url": "https://www.ithome.com/1/036/046.htm",
+          "source": "IT之家",
+          "time": "2026-12-02T15:33:20.000Z",
+          "desc": "<p data-vmark=\"644d\">IT之家 12 月 2 日消息，欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。</p><p data-vmark=\"c2f2\">欧盟委员会表示，",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "安克推出 160W 六合一胶囊桌面充电站：4C + 2A、屏幕提供时钟功能，559 元",
-          "url": "https://www.ithome.com/1/035/347.htm",
+          "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
+          "url": "https://www.ithome.com/1/036/045.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:23:14.000Z",
-          "desc": "<p data-vmark=\"9afe\">IT之家 12 月 1 日消息，安克现已在京东上架一款 Anker 胶囊桌面充电站，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元。</p><dir><a href=\"ht",
+          "time": "2026-12-02T15:26:01.000Z",
+          "desc": "<p data-vmark=\"326f\">IT之家 12 月 2 日消息，《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。</p><p style=\"text-align",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起",
-          "url": "https://www.ithome.com/1/035/346.htm",
+          "title": "小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机",
+          "url": "https://www.ithome.com/1/036/044.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:21:36.000Z",
-          "desc": "<p data-vmark=\"e2b0\">IT之家 12 月 1 日消息，经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。</p><p data-vmark=\"b238\">其中 Turbo 5 标准版：</p><u",
+          "time": "2026-12-02T15:22:56.000Z",
+          "desc": "<p data-vmark=\"c32c\">IT之家 12 月 2 日消息，小米社区今日宣布，<strong>将邀请 500 位米粉在北京相见，参与小米科技盛会</strong>。根据规划，即日起至 12 月 8 日，用户可报名参与活动。</",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "《纽约时报》要求旗下摄影师不要用 Photoshop 2027，担忧 AI 功能影响新闻照片真实性",
-          "url": "https://www.ithome.com/1/035/345.htm",
+          "title": "《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商",
+          "url": "https://www.ithome.com/1/036/043.htm",
           "source": "IT之家",
-          "time": "2026-12-01T14:18:58.000Z",
-          "desc": "<p data-vmark=\"351f\">IT之家 12 月 1 日消息，据科技媒体 The Verge 报道，《纽约时报》近日提醒旗下自由摄影师不要使用 Adobe Photoshop 2027，因为这款软件的部分功能会以用户无法察觉的方",
-          "section": "tech",
-          "kw": [
-            "AI"
-          ]
-        },
-        {
-          "title": "Nothing 详解 Ear (note) 耳机配套应用程序 Essential：支持 AI 转录与 MCP 连接器",
-          "url": "https://www.ithome.com/1/035/342.htm",
-          "source": "IT之家",
-          "time": "2026-12-01T14:03:47.000Z",
-          "desc": "<p data-vmark=\"7222\">IT之家 12 月 1 日消息，Nothing 官方昨天在 X 平台公布了 Ear (note) 耳机的配套应用程序 Essential，<strong>功能包括 AI 转录和 MCP 连接器等</",
-          "section": "tech",
-          "kw": [
-            "AI"
-          ]
-        },
-        {
-          "title": "加拿大笨贼偷 Meta 雷朋联名智能眼镜，误触录像功能上传自拍照及整个盗窃过程",
-          "url": "https://www.ithome.com/1/035/338.htm",
-          "source": "IT之家",
-          "time": "2026-12-01T13:57:12.000Z",
-          "desc": "<p data-vmark=\"9f18\">IT之家 12 月 1 日消息，据外媒 The Guardian 报道，加拿大一名窃贼近日在商店盗窃 Meta 雷朋联名智能眼镜时，疑似因不熟悉设备操作，意外触发了眼镜的录像功能，不仅将整个盗窃过程",
+          "time": "2026-12-02T15:20:58.000Z",
+          "desc": "<p data-vmark=\"00af\">IT之家 12 月 2 日消息，据游戏媒体 IGN 今天报道，今年早些时候，曾是微软 XBOX 旗下工作室之一的 Undead Labs 在重组计划中剥离，《腐烂国度 3》一度陷入停滞。</p><p",
           "section": "tech",
           "kw": []
         }
@@ -250,85 +246,83 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Advent of Code 2026",
-          "url": "https://adventofcode.com/2026",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 203,
-          "time": "2026-12-01T13:47:57.000Z",
+          "hot": 1122,
+          "time": "2026-12-02T15:52:27.000Z",
           "kw": []
         },
         {
-          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-          "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+          "title": "What to Make of the NSA Advisory",
+          "url": "https://words.filippo.io/nsa-advisory/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 113,
-          "time": "2026-12-01T13:36:15.000Z",
+          "hot": 72,
+          "time": "2026-12-02T19:24:41.000Z",
           "kw": []
         },
         {
-          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-          "url": "https://hugo0.com/micromorts",
+          "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+          "url": "https://8e9f.github.io/amber_eye/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 18,
-          "time": "2026-12-01T14:13:59.000Z",
+          "hot": 89,
+          "time": "2026-12-02T18:38:35.000Z",
           "kw": []
         },
         {
-          "title": "Show HN: A GUI for polishing the text your coding agent writes",
-          "url": "https://draftmux.raine.dev/",
+          "title": "Apple honors Warren Buffett on their homepage",
+          "url": "https://www.apple.com",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 101,
-          "time": "2026-12-01T11:29:50.000Z",
+          "hot": 129,
+          "time": "2026-12-02T17:21:17.000Z",
           "kw": []
         },
         {
-          "title": "Bob's Company",
-          "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+          "title": "Truss: A programming language optimized for agent-written software",
+          "url": "https://github.com/finiteloop/truss",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 323,
-          "time": "2026-12-01T08:46:34.000Z",
+          "hot": 51,
+          "time": "2026-12-02T18:51:35.000Z",
           "kw": []
         },
         {
-          "title": "Goals don't work. Rely on your values",
-          "url": "https://adam.ci/train/goals-do-not-work/",
+          "title": "Zig gets improved float parser/formatter",
+          "url": "https://codeberg.org/ziglang/zig/pulls/37793",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 123,
-          "time": "2026-12-01T11:00:09.000Z",
+          "hot": 79,
+          "time": "2026-12-02T18:42:21.000Z",
           "kw": []
         },
         {
-          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "title": "The end of freelance web development",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 161,
-          "time": "2026-12-01T12:13:00.000Z",
-          "kw": [
-            "AI"
-          ]
+          "hot": 179,
+          "time": "2026-12-02T18:00:41.000Z",
+          "kw": []
         },
         {
-          "title": "Nuclear magnetic resonance on a single atom with a local probe",
-          "url": "https://www.nature.com/articles/s41467-026-78801-5",
+          "title": "Subminute CI",
+          "url": "https://engineering.moab.com/posts/subminute-ci/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 22,
-          "time": "2026-11-30T12:41:56.000Z",
+          "hot": 97,
+          "time": "2026-12-02T17:54:06.000Z",
           "kw": []
         }
       ]
@@ -932,7 +926,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-11-30T06:58:43.506Z"
+      "updatedAt": "2026-12-01T14:59:44.839Z"
     }
   ],
   "sources": [
@@ -990,7 +984,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "This operation was aborted"
+      "error": "HTTP 503"
     },
     {
       "id": "hn",
@@ -998,5 +992,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 11
+  "keywordHits": 8
 }
