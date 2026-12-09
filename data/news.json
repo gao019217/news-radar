@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T10:16:35.342Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T10:20:01.342Z",
+  "date": "2026-12-09",
   "total": 87,
   "sections": [
     {
@@ -8,7 +8,7 @@
       "name": "每日要闻",
       "items": [
         {
-          "title": "暴雪、寒潮等 4 预警齐发：江西、湖南、广西等局地降温可达 14 至 16℃；湖北、陕西、河南等地有暴雪",
+          "title": "12 月出游淡季机票迎 “地板价”，多航线加上机建燃油都比高铁便宜",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -17,7 +17,7 @@
           "kw": []
         },
         {
-          "title": "医保个人账户跨省共济全面支持跨省就医购药使用，覆盖所有省份、所有统筹地区",
+          "title": "今年前 11 个月我国货物贸易进出口同比增长 20.8%，延续良好增长态势；其中出口增长 18.1%，进口增长 24.6%",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -26,25 +26,29 @@
           "kw": []
         },
         {
-          "title": "2026 年访澳旅客累计已突破 4000 万人次，较 2025 年提前 26 天",
+          "title": "11 月我国新能源乘用车零售渗透率首破 70%，崔东树：明年车市会比今年好",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 3,
           "hot": null,
-          "kw": []
+          "kw": [
+            "新能源"
+          ]
         },
         {
-          "title": "中国商飞在航展首日获 C919 超 200 架订单，其实际执行航班量超 7.1 万班次",
+          "title": "工信部拟修订电动汽车碰撞后安全要求：明确碰撞后电池需 60 分钟内不起火不爆炸",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 4,
           "hot": null,
-          "kw": []
+          "kw": [
+            "电池"
+          ]
         },
         {
-          "title": "官方通报 “付费参观中国天眼”：全面停止有偿进入基地参观，涉事酒店停业，多人被处理",
+          "title": "广州租房代收水电新规明年 1 月 1 日起实施：房东加收水电费面临最高 5 倍罚款",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -53,7 +57,7 @@
           "kw": []
         },
         {
-          "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过 40%",
+          "title": "官方定调 2027 年楼市：现房销售、主办银行等全面进入落地年",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -62,18 +66,16 @@
           "kw": []
         },
         {
-          "title": "11 月末我国外汇储备规模为 33841 亿美元，降幅为 0.62%；央行连续 25 个月增持黄金，11 月末黄金储备约 2455 吨",
+          "title": "医保局：2026 年度全国基本医保参保人数 13.31 亿，连续两年实现增长，参保率稳定在 95%",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 7,
           "hot": null,
-          "kw": [
-            "央行"
-          ]
+          "kw": []
         },
         {
-          "title": "全球首例商业化脑机接口植入者：总费用近 50 万元，手部功能有提升但尚难应付正常生活",
+          "title": "中国手术机器人在意大利 “上岗”，首进公立医院主刀手术，医生：精度更高、结果更好",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -82,7 +84,7 @@
           "kw": []
         },
         {
-          "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物，其在寻找 “胶球” 方面取得突破",
+          "title": "2026 全球 20 个最佳购物城市榜单发布：上海登顶榜首，超伦敦、东京、纽约，购物体验被评为处于巅峰状态",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -91,7 +93,7 @@
           "kw": []
         },
         {
-          "title": "特斯拉与 SpaceX 正式终止合并谈判，双方未能就估值等条款达成一致，特斯拉盘前跌超 10%",
+          "title": "2027 年 U20 亚洲杯抽签：东道主中国队落位 A 组，07、08 年龄段球员迎来大赛首秀",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -100,7 +102,7 @@
           "kw": []
         },
         {
-          "title": "美国拟放宽商业火箭发射规定，目标到 2035 年实现每年 10000 次火箭发射",
+          "title": "韩国拟将刑责年龄由 “不满 14 周岁” 下调为 “不满 13 周岁”，将是韩国 70 多年来首次修改刑责年龄",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -109,18 +111,16 @@
           "kw": []
         },
         {
-          "title": "YouTube 拟将全 AI 生成音乐排除出订阅收入分成计划，以保人类创作者权益",
+          "title": "英国明年 5 月起正式实施社交媒体禁令，禁止 16 岁以下人群使用一系列社交媒体应用程序",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 12,
           "hot": null,
-          "kw": [
-            "AI"
-          ]
+          "kw": []
         },
         {
-          "title": "韩国选出最能代表 2026 年的成语 “无耻之耻”，意为应当以不知羞耻为耻，出自中国古籍《孟子》",
+          "title": "国际航协：2027 年航空业燃油支出预计将创纪录，较 2026 年增长 18%",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -129,16 +129,18 @@
           "kw": []
         },
         {
-          "title": "越南拟在河内建设耗资 9.19 亿美元的特朗普大厦，楼高 360 米为全越南最高",
+          "title": "英伟达、微软、OpenAI 宣布结盟：推动 AI 数据互通，打破 AI 智能体数据壁垒",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 14,
           "hot": null,
-          "kw": []
+          "kw": [
+            "AI"
+          ]
         },
         {
-          "title": "英国计划 2027 年底废除纸质股票，推动证券市场全面数字化",
+          "title": "2026 年德国企业破产数量或创 14 年新高：预计 2026 年将达到 2.62 万家，较 2025 年增加 9%",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -153,102 +155,104 @@
       "name": "全网热搜",
       "items": [
         {
-          "title": "马斯克将向梁杰财捐款",
-          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%B0%86%E5%90%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE",
+          "title": "杨有林受贿22.14亿余元",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%9C%89%E6%9E%97%E5%8F%97%E8%B4%BF22.14%E4%BA%BF%E4%BD%99%E5%85%83",
           "source": "微博",
           "platform": "微博",
           "rank": 1,
-          "hot": 1894723,
+          "hot": 2369436,
           "desc": "",
           "kw": []
         },
         {
-          "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
-          "url": "https://s.weibo.com/weibo?q=%E9%BB%91%E4%BA%BA%E6%B3%95%E5%AE%98%E5%AE%BD%E6%85%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E8%A2%AB%E8%A6%81%E6%B1%82%E6%92%A4%E8%81%8C",
+          "title": "字节内部全员信",
+          "url": "https://s.weibo.com/weibo?q=%E5%AD%97%E8%8A%82%E5%86%85%E9%83%A8%E5%85%A8%E5%91%98%E4%BF%A1",
           "source": "微博",
           "platform": "微博",
           "rank": 2,
-          "hot": 1008965,
+          "hot": 1428359,
           "desc": "",
           "kw": []
         },
         {
-          "title": "2026中国经济高频词",
-          "url": "https://s.weibo.com/weibo?q=2026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%AB%98%E9%A2%91%E8%AF%8D",
+          "title": "新模式新业态激发就业新机遇",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E6%A8%A1%E5%BC%8F%E6%96%B0%E4%B8%9A%E6%80%81%E6%BF%80%E5%8F%91%E5%B0%B1%E4%B8%9A%E6%96%B0%E6%9C%BA%E9%81%87",
           "source": "微博",
           "platform": "微博",
           "rank": 3,
-          "hot": 839970,
+          "hot": 1083846,
           "desc": "",
-          "kw": []
+          "kw": [
+            "就业"
+          ]
         },
         {
-          "title": "小罗伯特唐尼 无视刘思慕",
-          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%20%E6%97%A0%E8%A7%86%E5%88%98%E6%80%9D%E6%85%95",
+          "title": "杨有林被执行死刑",
+          "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91",
           "source": "微博",
           "platform": "微博",
           "rank": 4,
-          "hot": 798677,
+          "hot": 892401,
           "desc": "",
           "kw": []
         },
         {
-          "title": "原来眼睛生病了世界是这个样子",
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E7%9C%BC%E7%9D%9B%E7%94%9F%E7%97%85%E4%BA%86%E4%B8%96%E7%95%8C%E6%98%AF%E8%BF%99%E4%B8%AA%E6%A0%B7%E5%AD%90",
+          "title": "元旦可以请4休9",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%83%E6%97%A6%E5%8F%AF%E4%BB%A5%E8%AF%B74%E4%BC%919",
           "source": "微博",
           "platform": "微博",
           "rank": 5,
-          "hot": 636297,
+          "hot": 556071,
           "desc": "",
           "kw": []
         },
         {
-          "title": "麻枝准去世",
-          "url": "https://s.weibo.com/weibo?q=%E9%BA%BB%E6%9E%9D%E5%87%86%E5%8E%BB%E4%B8%96",
+          "title": "马航MH370可能坠落地",
+          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E5%8F%AF%E8%83%BD%E5%9D%A0%E8%90%BD%E5%9C%B0",
           "source": "微博",
           "platform": "微博",
           "rank": 6,
-          "hot": 621703,
+          "hot": 540313,
           "desc": "",
           "kw": []
         },
         {
-          "title": "孩子被喂布洛芬2年确诊肾病综合征",
-          "url": "https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E8%A2%AB%E5%96%82%E5%B8%83%E6%B4%9B%E8%8A%AC2%E5%B9%B4%E7%A1%AE%E8%AF%8A%E8%82%BE%E7%97%85%E7%BB%BC%E5%90%88%E5%BE%81",
+          "title": "顺丰回应被曝明知骗局仍配合发货",
+          "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7",
           "source": "微博",
           "platform": "微博",
           "rank": 7,
-          "hot": 582613,
+          "hot": 539905,
           "desc": "",
           "kw": []
         },
         {
-          "title": "曝湖南卫视跨年演唱会嘉宾",
-          "url": "https://s.weibo.com/weibo?q=%E6%9B%9D%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%98%89%E5%AE%BE",
+          "title": "云初令开播",
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E5%BC%80%E6%92%AD",
           "source": "微博",
           "platform": "微博",
           "rank": 8,
-          "hot": 367554,
+          "hot": 539494,
           "desc": "",
           "kw": []
         },
         {
-          "title": "一中国公民日本横滨遇袭",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91%E6%97%A5%E6%9C%AC%E6%A8%AA%E6%BB%A8%E9%81%87%E8%A2%AD",
+          "title": "小米汽车 特斯拉",
+          "url": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%20%E7%89%B9%E6%96%AF%E6%8B%89",
           "source": "微博",
           "platform": "微博",
           "rank": 9,
-          "hot": 322567,
+          "hot": 538430,
           "desc": "",
           "kw": []
         },
         {
-          "title": "成都警方通报持刀伤人案致2死4伤",
-          "url": "https://s.weibo.com/weibo?q=%E6%88%90%E9%83%BD%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88%E8%87%B42%E6%AD%BB4%E4%BC%A4",
+          "title": "白玉兰男女主角提名预测",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E7%8E%89%E5%85%B0%E7%94%B7%E5%A5%B3%E4%B8%BB%E8%A7%92%E6%8F%90%E5%90%8D%E9%A2%84%E6%B5%8B",
           "source": "微博",
           "platform": "微博",
           "rank": 10,
-          "hot": 313041,
+          "hot": 538036,
           "desc": "",
           "kw": []
         },
@@ -262,7 +266,8 @@
           "desc": "21世纪经济报道记者 周潇枭 北京报道12月7日，中共中央政治局召开会议，分析研究2027年经济工作。 会议指出，做好明年经济工作，要把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政",
           "kw": [
             "就业"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "多家车企宣布智驾开启收费，支持按月订阅或一次性买断，如何看待这种模式？你愿意为智驾付费吗？",
@@ -272,7 +277,8 @@
           "rank": 2,
           "hot": null,
           "desc": "智驾收费，近期正持续被行业热议。 智驾收费并不是一个陌生的话题，包括且不限于L2级辅助驾驶、L3级有条件自动驾驶以及更高自动驾驶级别。现有的智驾收费主要是L2级辅助驾驶，分为按月订阅制和一次性买断制，",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "段永平称「Claude已经写了99%的代码，码农基本都会失业」，有道理吗？程序员未来的竞争力会是什么？",
@@ -282,7 +288,8 @@
           "rank": 3,
           "hot": null,
           "desc": "[图片]",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "小米总裁卢伟冰称内存涨价远未结束，手机价格接下来还会继续上涨，是这样吗？消费者该提前换机还是继续等待？",
@@ -292,7 +299,8 @@
           "rank": 4,
           "hot": null,
           "desc": "12月7日，小米集团合伙人、总裁，手机部总裁，小米品牌总经理卢伟冰在社交平台发文称，小米18不是一台Pro级的标准版，而是一台“标准版Pro”。“2026年马上就要过去了，它会刻在智能手机和整个消费电",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "中国生产了全球约 90% 的烟花，为什么这个行业却几乎跑不出一家稳健的上市公司？",
@@ -302,7 +310,8 @@
           "rank": 5,
           "hot": null,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "Key社发布麻枝准讣告，如何评价他的一生？",
@@ -312,7 +321,8 @@
           "rank": 6,
           "hot": null,
           "desc": "[图片]",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "曝纽约法官当庭安慰涉嫌围殴致死华人厨师的少年嫌犯，称这只是指控而已，是真的吗？该做法是否符合司法规范？",
@@ -322,7 +332,8 @@
           "rank": 7,
           "hot": null,
           "desc": "法官安慰17岁凶手“别担心，这只是指控而已” 12月3日，在布鲁克林刑事法院的提审庭上，当17岁主犯纳扎亚·加迪斯特戴着手铐站在被告席上时，主持此次听证的布鲁克林最高法院法官克雷格·沃克（Craig ",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？",
@@ -332,7 +343,8 @@
           "rank": 8,
           "hot": null,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "在《西游记》中，为什么孙悟空可以使唤土地公，而猪八戒却不可以？",
@@ -342,7 +354,8 @@
           "rank": 9,
           "hot": null,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "11 月电影总票房 7.17 亿元，同比下降近 80%，传统电影正在失去观众吗？背后的原因是啥？",
@@ -352,7 +365,8 @@
           "rank": 10,
           "hot": null,
           "desc": "当一种新事物产生时，曾经风光无限的旧业态甚至算不上它的“主要对手”，这才是最让人唏嘘的。 撰文丨张明扬 刚刚过去的11月，堪称中国电影业15年来的“至暗时刻”。 11月的电影总票房是7.17亿元，这是",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "多家车企智驾要收费了",
@@ -362,7 +376,8 @@
           "rank": 1,
           "hot": 12112857,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "第十六届中国航展",
@@ -372,7 +387,8 @@
           "rank": 2,
           "hot": 11460880,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "推动中国经济航船破浪前行",
@@ -382,7 +398,8 @@
           "rank": 3,
           "hot": 11180535,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "勇士120:119险胜鹈鹕",
@@ -392,7 +409,8 @@
           "rank": 4,
           "hot": 11093288,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "单县鸡汤羊油饼烟火气十足",
@@ -402,7 +420,8 @@
           "rank": 5,
           "hot": 10432093,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "2026我的旅途之最",
@@ -412,7 +431,8 @@
           "rank": 6,
           "hot": 10400522,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "杨瀚森有望13日对阵老鹰复出",
@@ -422,7 +442,8 @@
           "rank": 7,
           "hot": 9252005,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "许昕这把给甲亢哥整懵了",
@@ -432,7 +453,8 @@
           "rank": 8,
           "hot": 9214171,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "巴恩斯54分追平猛龙队史纪录",
@@ -442,7 +464,8 @@
           "rank": 9,
           "hot": 9194534,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "抖音落日合唱派对宁波场官宣",
@@ -452,7 +475,8 @@
           "rank": 10,
           "hot": 9137389,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "中方回应外媒涉60万枚英伟达芯片报道",
@@ -573,78 +597,78 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
-          "url": "https://www.ithome.com/1/038/774.htm",
+          "title": "导演罗素兄弟呼吁粉丝不要剧透《复仇者联盟 5：毁灭之日》，内地定档 12 月 16 日全球领先上映",
+          "url": "https://www.ithome.com/1/039/392.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:46:42.000Z",
-          "desc": "<p data-vmark=\"b249\">IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。</p><p data-vmark=\"",
+          "time": "2026-12-09T10:02:23.000Z",
+          "desc": "<p data-vmark=\"53bf\">IT之家 12 月 9 日消息，导演罗素兄弟今日发布长文，<strong>呼吁粉丝不要剧透《复仇者联盟 5：毁灭之日》</strong>，并称本片并非终结，而是新的开始。</p><p data-vm",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "SEMI 报告：预计 2028 年全球半导体设备销售额将达 2790 亿美元",
+          "url": "https://www.ithome.com/1/039/390.htm",
+          "source": "IT之家",
+          "time": "2026-12-09T10:01:30.000Z",
+          "desc": "<p data-vmark=\"7820\">IT之家 12 月 9 日消息，SEMI 近日公布《年终全球半导体设备预测报告》。</p><p data-vmark=\"7b38\">该报告预测，2026 年全球原始设备制造商（OEM）的半导体制造设",
           "section": "tech",
           "kw": [
-            "AI"
+            "半导体"
           ]
         },
         {
-          "title": "盖世小鸡天启 Pro 手柄上市：赛博绿-有线 349 元、甜心彩虹-无线 449 元",
-          "url": "https://www.ithome.com/1/038/773.htm",
+          "title": "苹果就 18.4 亿欧元欧盟反垄断罚款上诉：法院开庭审理，涉及 App Store 音乐流媒体规则",
+          "url": "https://www.ithome.com/1/039/388.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:46:23.000Z",
-          "desc": "<p data-vmark=\"e758\">IT之家 12 月 8 日消息，盖世小鸡 (GameSir) 今日正式发售了获得 XBOX 授权的天启 Pro 手柄控制器。首批推出的赛博绿配色有线款售价 349 元、甜心彩虹配色无线款则是 449",
+          "time": "2026-12-09T10:01:22.000Z",
+          "desc": "<p data-vmark=\"66d0\">IT之家 12 月 9 日消息，据道琼斯今日报道，苹果公司律师代表于当地时间 12 月 9 日上午出席欧盟普通法院庭审，对欧盟反垄断机构开出的 18.4 亿欧元<span class=\"exch-m",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "vivo S70 系列手机规格曝光：标配 8000mAh 大电池、旗舰版搭骁龙 8s Gen 4 处理器",
-          "url": "https://www.ithome.com/1/038/772.htm",
+          "title": "理想汽车谢炎回应自研芯片受限传闻：马赫 M100 目前正常生产和出货，马赫 M200 也已获 CCATS 认证",
+          "url": "https://www.ithome.com/1/039/373.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:45:04.000Z",
-          "desc": "<p data-vmark=\"d658\">IT之家 12 月 8 日消息，博主 @体验more 现已曝光了 vivo S70 系列手机规格信息，IT之家整理如下：</p><h3 data-vmark=\"b27a\"><strong>vivo ",
+          "time": "2026-12-09T09:56:15.000Z",
+          "desc": "<p data-vmark=\"b79a\">IT之家 12 月 9 日消息，《晚点 LatePost》昨日报道称，多位汽车供应链人士透露，<strong>台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目</strong>。受影响的既有",
           "section": "tech",
           "kw": [
-            "电池"
+            "芯片"
           ]
         },
         {
-          "title": "货拉拉披露部分小哥利用平台垫付规则骗取公司资金，涉案人员已被依法采取刑事强制措施",
-          "url": "https://www.ithome.com/1/038/770.htm",
+          "title": "嫦娥六号月壤样本研究发现月球液态水活动痕迹",
+          "url": "https://www.ithome.com/1/039/372.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:43:33.000Z",
-          "desc": "<p data-vmark=\"0513\">IT之家 12 月 8 日消息，货拉拉廉正中心今日发布案件公告，称近期发现宁波、金华两地部分搬家小哥涉嫌<strong>利用平台垫付规则骗取公司资金</strong>。目前，货拉拉已向公安机关报案，",
+          "time": "2026-12-09T09:56:12.000Z",
+          "desc": "<p data-vmark=\"c911\">IT之家 12 月 9 日消息，据新华社从南京大学获悉，南京大学张爱铖教授与国家纳米科学中心郑强研究员组成的联合团队，利用国家航天局提供的嫦娥六号月壤样品，发现了特殊的纳米级磁铁矿细脉，<stron",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "小米米家咖啡杯发售：316L 不锈钢内胆 + 510mL 容量，69 元",
-          "url": "https://www.ithome.com/1/038/768.htm",
+          "title": "银河通用王鹤：2028 年具身智能将迎来“ChatGPT 时刻”",
+          "url": "https://www.ithome.com/1/039/352.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:38:12.000Z",
-          "desc": "<p data-vmark=\"6103\">IT之家 12 月 8 日消息，小米旗下米家咖啡杯现已在京东发售，该产品采用白色外观，拥有 510ml 大容量，支持 6 小时保温保冷，建议零售价 99 元，首发价 69 元。</p><dir><a",
+          "time": "2026-12-09T09:45:43.000Z",
+          "desc": "<p data-vmark=\"0ce5\">IT之家 12 月 9 日消息，据新浪科技今天报道，银河通用机器人生态大会今日在京举办，银河通用创始人兼 CTO 王鹤在与新浪科技等媒体的交流中表示，<strong>2028 年具身智能将迎来属于自",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
-          "url": "https://www.ithome.com/1/038/767.htm",
+          "title": "灵巧手公司达显身手机器人完成数亿元人民币融资",
+          "url": "https://www.ithome.com/1/039/336.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:37:02.000Z",
-          "desc": "<p data-vmark=\"dd98\">IT之家 12 月 8 日消息，亚马逊今日发文称，正在得克萨斯州奥斯汀测试一款能够爬楼梯、跨越台阶的四足轮式配送机器人。</p><p data-vmark=\"9e71\">这款机器人可以从亚马逊配送车",
+          "time": "2026-12-09T09:35:07.000Z",
+          "desc": "<p data-vmark=\"b43b\">IT之家 12 月 9 日消息，据界面新闻今天报道，灵巧手公司达显身手机器人已于近日完成数亿元人民币融资。本轮由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核心技术研发、产品可靠性",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "极氪官宣全球交付突破 100 万辆，首台量产车 2021 年 10 月下线",
-          "url": "https://www.ithome.com/1/038/766.htm",
+          "title": "港交所：12 月 14 日取消恒大汽车上市地位",
+          "url": "https://www.ithome.com/1/039/334.htm",
           "source": "IT之家",
-          "time": "2026-12-08T09:33:57.000Z",
-          "desc": "<p data-vmark=\"8d82\">IT之家 12 月 8 日消息，极氪官方今日宣布，<strong>全球交付突破 100 万辆</strong>。</p><p style=\"text-align: center;\" data-vma",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "千寻智能开源具身基础模型 Spirit v1.8：预训练 500 小时性能超上代 5000 小时版本",
-          "url": "https://www.ithome.com/1/038/765.htm",
-          "source": "IT之家",
-          "time": "2026-12-08T09:33:37.000Z",
-          "desc": "<p data-vmark=\"dd48\">IT之家 12 月 8 日消息，千寻智能今日宣布开源新一代具身基础模型 Spirit v1.8。该模型通过协同优化数据质量、多样性与训练配比，改善 Scaling 学习曲线，让数据增长更有效地转化为",
+          "time": "2026-12-09T09:30:42.000Z",
+          "desc": "<p data-vmark=\"dfc2\">IT之家 12 月 9 日消息，香港联合交易所今日发布通告，宣布 2026 年 12 月 14 日上午 9 时起，中国恒大新能源汽车集团有限公司的上市地位将根据《上市规则》第 6.01A (1) 条",
           "section": "tech",
           "kw": []
         }
@@ -813,85 +837,83 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Ten years ago I asked HN for help",
-          "url": "https://news.ycombinator.com/item?id=50805617",
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 197,
-          "time": "2026-12-08T08:17:34.000Z",
+          "hot": 332,
+          "time": "2026-12-09T03:30:24.000Z",
           "kw": []
         },
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "url": "https://news.ycombinator.com/item?id=50798828",
+          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 1048,
-          "time": "2026-12-07T18:46:09.000Z",
+          "hot": 125,
+          "time": "2026-12-09T05:08:06.000Z",
           "kw": []
         },
         {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 628,
-          "time": "2026-12-07T21:06:26.000Z",
+          "hot": 1074,
+          "time": "2026-12-08T17:03:55.000Z",
           "kw": []
         },
         {
-          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "title": "The Intel 8087 chip: logarithm algorithms",
+          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 257,
-          "time": "2026-12-08T01:43:08.000Z",
+          "hot": 59,
+          "time": "2026-12-09T06:28:47.000Z",
           "kw": []
         },
         {
-          "title": "Ask HN: Is learning a waste of time?",
-          "url": "https://news.ycombinator.com/item?id=50797973",
+          "title": "The 10 Levels of Shader Math",
+          "url": "https://fragcoord.xyz/t/tf1bv2g5",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 717,
-          "time": "2026-12-07T17:37:36.000Z",
+          "hot": 61,
+          "time": "2026-12-06T03:20:29.000Z",
           "kw": []
         },
         {
-          "title": "Finding a zero-day RCE in Zoom's custom video codec",
-          "url": "https://mrbruh.com/zoom/",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 210,
-          "time": "2026-12-08T01:32:55.000Z",
+          "hot": 885,
+          "time": "2026-12-08T14:48:53.000Z",
           "kw": []
         },
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 366,
-          "time": "2026-12-07T15:39:06.000Z",
-          "kw": [
-            "AI"
-          ]
+          "hot": 350,
+          "time": "2026-12-08T19:57:30.000Z",
+          "kw": []
         },
         {
-          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+          "url": "https://twitter.com/paulmillr/status/2129049156719427881",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 277,
-          "time": "2026-12-07T21:20:41.000Z",
+          "hot": 141,
+          "time": "2026-12-05T07:26:42.000Z",
           "kw": []
         }
       ]
@@ -910,13 +932,15 @@
     },
     {
       "id": "hot:zhihu",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 限流"
     },
     {
       "id": "hot:douyin",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 限流"
     },
     {
       "id": "hot:toutiao",
@@ -948,7 +972,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "HTTP 503"
+      "error": "This operation was aborted"
     },
     {
       "id": "hn",
@@ -956,5 +980,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 8
+  "keywordHits": 9
 }
