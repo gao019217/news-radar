@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:54:42.090Z",
+  "generatedAt": "2026-12-16T11:22:31.467Z",
   "date": "2026-12-16",
   "total": 87,
   "sections": [
@@ -8,76 +8,78 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
-          "url": "https://www.ithome.com/1/042/521.htm",
+          "title": "荣耀官宣 X 系列手机累计用户突破 1.7 亿，全新 X90 Pro Max“年年有鱼”外观同步公开",
+          "url": "https://www.ithome.com/1/043/072.htm",
           "source": "IT之家",
-          "time": "2026-12-15T18:15:39.000Z",
-          "desc": "<p data-vmark=\"0000\"> IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距离上次发布 Be",
+          "time": "2026-12-16T10:43:27.000Z",
+          "desc": "<p data-vmark=\"0e9f\">IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。</p><p data-vmark=\"4dd8\" sty",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
-          "url": "https://www.ithome.com/1/042/520.htm",
+          "title": "甲骨文修复存在 24 年的漏洞：无需账号密码即可访问目标数据库，CVSS 评分 9.8",
+          "url": "https://www.ithome.com/1/043/071.htm",
           "source": "IT之家",
-          "time": "2026-12-15T18:15:39.000Z",
-          "desc": "<p data-vmark=\"0000\"> IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔",
+          "time": "2026-12-16T10:41:30.000Z",
+          "desc": "<p data-vmark=\"c97d\">IT之家 12 月 16 日消息，当地时间周二，甲骨文（Oracle）宣布其修复了一个存在约 24 年的数据库严重安全漏洞。</p><p data-vmark=\"ad81\">该漏洞编号为 CVE-2",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "苹果 iOS/iPadOS 27.4 开发者预览版 Beta 发布",
-          "url": "https://www.ithome.com/1/042/519.htm",
+          "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
+          "url": "https://www.ithome.com/1/043/070.htm",
           "source": "IT之家",
-          "time": "2026-12-15T18:15:38.000Z",
-          "desc": "<p style=\"text-align: center;\" data-vmark=\"0000\"> 【<a href=\"#profile-download\">点此直达升级教程</a>】 </p><p data-vmark=\"0001\"> I",
+          "time": "2026-12-16T10:38:57.000Z",
+          "desc": "<p data-vmark=\"156c\">IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。</",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "苹果 watchOS 27.4 开发者预览版 Beta 发布",
-          "url": "https://www.ithome.com/1/042/518.htm",
+          "title": "开源模拟器 / 虚拟化工具 QEMU 11.2 发布：支持英特尔 APX 指令模拟、新增安全控制机制",
+          "url": "https://www.ithome.com/1/043/069.htm",
           "source": "IT之家",
-          "time": "2026-12-15T18:14:04.000Z",
-          "desc": "<p style=\"text-align: center;\" data-vmark=\"0000\"> 【<a href=\"#profile-download\">点此直达升级教程</a>】 </p><p data-vmark=\"0001\"> I",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
-          "url": "https://www.ithome.com/1/042/514.htm",
-          "source": "IT之家",
-          "time": "2026-12-15T16:00:00.000Z",
-          "desc": "<p data-vmark=\"a1c8\">IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。</p><p data-vmark=\"faae\">据灯塔专业版实时数据，截至 12 月 ",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-          "url": "https://www.ithome.com/1/042/513.htm",
-          "source": "IT之家",
-          "time": "2026-12-15T15:46:22.000Z",
-          "desc": "<p data-vmark=\"8c97\">IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，<strong>分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000",
+          "time": "2026-12-16T10:38:48.000Z",
+          "desc": "<p data-vmark=\"7854\">IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.2 现已发布，新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展 AR",
           "section": "tech",
           "kw": [
-            "AI"
+            "化工"
           ]
         },
         {
-          "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
-          "url": "https://www.ithome.com/1/042/512.htm",
+          "title": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
+          "url": "https://www.ithome.com/1/043/068.htm",
           "source": "IT之家",
-          "time": "2026-12-15T15:44:28.000Z",
-          "desc": "<p data-vmark=\"bcf4\">IT之家 12 月 15 日消息，路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示，<strong>预计</strong><str",
+          "time": "2026-12-16T10:38:12.000Z",
+          "desc": "<p data-vmark=\"78e5\">IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能",
+          "section": "tech",
+          "kw": [
+            "芯片"
+          ]
+        },
+        {
+          "title": "移动端全覆盖：QQ 音乐简洁版登陆华为鸿蒙 HarmonyOS 系统，绿钻权益互通",
+          "url": "https://www.ithome.com/1/043/066.htm",
+          "source": "IT之家",
+          "time": "2026-12-16T10:35:19.000Z",
+          "desc": "<p data-vmark=\"4d2d\">IT之家 12 月 16 日消息，继登陆安卓、iOS 平台后，“复活”归来的 QQ 音乐简洁版成功完成移动端三大主流系统全适配，<strong>并于今日正式上线鸿蒙 HarmonyOS 系统</st",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
-          "url": "https://www.ithome.com/1/042/511.htm",
+          "title": "黄仁勋反对奢华派对，但英伟达今年将为远程办公者组织圣诞聚会",
+          "url": "https://www.ithome.com/1/043/063.htm",
           "source": "IT之家",
-          "time": "2026-12-15T15:34:42.000Z",
-          "desc": "<p data-vmark=\"3436\">IT之家 12 月 15 日消息，塔防游戏《植物大战僵尸 2》官方今日宣布，<strong>本作的鸿蒙版本将于 12 月 16 日上线</strong>，号称“还是原来的味道”。</p><p sty",
+          "time": "2026-12-16T10:27:06.000Z",
+          "desc": "<p data-vmark=\"bc44\">IT之家 12 月 16 日消息，据商业内幕（Business Insider）今日报道，英伟达长期以来都不喜欢举办铺张奢华的全公司圣诞派对，而是更倾向于将资源投入社区公益活动。</p><p dat",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "大上科技推出全球首款 10.3 英寸 Kaleido 4 彩色墨水屏显示器 Paperlike 103C，色域容积提升 2 倍",
+          "url": "https://www.ithome.com/1/043/062.htm",
+          "source": "IT之家",
+          "time": "2026-12-16T10:25:25.000Z",
+          "desc": "<p data-vmark=\"da3c\">IT之家 12 月 16 日消息，大上科技昨日推出全球首款搭载 E Ink Kaleido 4 技术的 10.3 英寸彩色墨水屏显示器 &nbsp;Paperlike 103C。</p><p sty",
           "section": "tech",
           "kw": []
         }
@@ -246,83 +248,87 @@
       "name": "海外技术热点",
       "items": [
         {
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 29,
+          "time": "2026-12-16T11:02:32.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 732,
+          "time": "2026-12-16T00:26:59.000Z",
+          "kw": []
+        },
+        {
+          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+          "url": "https://cloud-lab-lovis.vercel.app",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 40,
+          "time": "2026-12-16T10:14:21.000Z",
+          "kw": []
+        },
+        {
           "title": "Researcher releases iOS zero-day after no response from Apple",
           "url": "https://github.com/lostfnm/hotd0g",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 849,
+          "hot": 2239,
           "time": "2026-12-15T16:03:32.000Z",
           "kw": []
         },
         {
-          "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-          "url": "https://github.com/rfgplk/fibmalloc",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 59,
-          "time": "2026-12-15T17:26:23.000Z",
+          "hot": 249,
+          "time": "2026-12-16T03:26:39.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Pwned Rewind: Your Data Breach History in Review",
+          "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 10,
+          "time": "2026-12-16T10:19:51.000Z",
           "kw": []
         },
         {
-          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-          "url": "https://jo3-l.dev/posts/chonky-sdk/",
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 71,
-          "time": "2026-12-15T16:19:24.000Z",
+          "hot": 904,
+          "time": "2026-12-15T19:14:36.000Z",
           "kw": []
         },
         {
-          "title": "Ask HN: How do I stop getting dumber",
-          "url": "https://news.ycombinator.com/item?id=50906074",
+          "title": "Myths of Maths: The Golden Ratio",
+          "url": "https://plus.maths.org/myths-maths-golden-ratio",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 287,
-          "time": "2026-12-15T15:26:14.000Z",
-          "kw": []
-        },
-        {
-          "title": "Go Contributions in the LLM Era",
-          "url": "https://go.dev/blog/llm-era",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 128,
-          "time": "2026-12-15T14:53:47.000Z",
-          "kw": []
-        },
-        {
-          "title": "ZRuby: A Ruby Implementation in Zig",
-          "url": "https://github.com/tenderlove/zruby",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 88,
-          "time": "2026-12-15T15:31:05.000Z",
-          "kw": []
-        },
-        {
-          "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-          "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 81,
-          "time": "2026-12-13T01:53:21.000Z",
-          "kw": []
-        },
-        {
-          "title": "Principles of Loop Engineering",
-          "url": "https://jonathannen.com/principles-of-loop-engineering/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 425,
-          "time": "2026-12-15T11:35:41.000Z",
+          "hot": 45,
+          "time": "2026-12-13T07:04:43.000Z",
           "kw": []
         }
       ]
@@ -922,7 +928,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-14T13:05:54.656Z"
+      "updatedAt": "2026-12-15T18:54:42.090Z"
     }
   ],
   "sources": [
@@ -980,7 +986,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "HTTP 503"
+      "error": "This operation was aborted"
     },
     {
       "id": "hn",
@@ -988,5 +994,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 6
+  "keywordHits": 9
 }
