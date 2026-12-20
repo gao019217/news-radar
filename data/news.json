@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T04:26:45.422Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T04:07:08.884Z",
+  "date": "2026-12-20",
   "total": 87,
   "sections": [
     {
@@ -8,7 +8,7 @@
       "name": "每日要闻",
       "items": [
         {
-          "title": "元旦假期旅游预订升温：跨年当天 “南北两头热”，演唱会带动周边酒店预订涨超 13 倍",
+          "title": "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -17,18 +17,16 @@
           "kw": []
         },
         {
-          "title": "财政部：前 11 月全国税收收入 17.41 万亿元，增长 5.6%；个人所得税 17968 亿元，同比增长 22.3%",
+          "title": "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 2,
           "hot": null,
-          "kw": [
-            "财政"
-          ]
+          "kw": []
         },
         {
-          "title": "中疾控：全国流感处于中流行水平，人偏肺病毒检测阳性率有上升",
+          "title": "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -37,7 +35,7 @@
           "kw": []
         },
         {
-          "title": "三部门发布低温心脑血管健康风险提示：青海、湖北、湖南、安徽、浙江五省局部地区风险高",
+          "title": "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -46,7 +44,7 @@
           "kw": []
         },
         {
-          "title": "山东、广东、四川、福建等发布通知：符合条件的退役大学生士兵可以免试读本科",
+          "title": "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -55,7 +53,7 @@
           "kw": []
         },
         {
-          "title": "报告：未成年人网络娱乐用时中刷视频居首占 26.5%，玩游戏较去年下降 2.1% 至 17.6%，排第二",
+          "title": "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新方法，可准确检出猪鸭鸡成分含量",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -64,7 +62,7 @@
           "kw": []
         },
         {
-          "title": "上海市出租汽车客运服务规范出台，网约车不得线下揽客",
+          "title": "前 11 月证券交易印花税收入 2675 亿元，同比增长 44.2%，距 2022 年峰值 2759 亿元仅差 84 亿元",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -73,18 +71,16 @@
           "kw": []
         },
         {
-          "title": "市场研究机构：预计明年逾 5000 万部智能手机将搭载二手存储芯片，博主称尽量别买杂牌",
+          "title": "国内金饰克价跌至 1106 元，较年内高点跌去 607 元",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 8,
           "hot": null,
-          "kw": [
-            "芯片"
-          ]
+          "kw": []
         },
         {
-          "title": "我国又一型重复使用火箭 “智神星一号” 完成垂直起降技术验证，飞行高度 5 公里，落点精度 1.72 米",
+          "title": "我国刷新超导温度纪录，从零下 269℃ 到逼近 0℃，人类探索了 115 年",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -93,49 +89,49 @@
           "kw": []
         },
         {
-          "title": "《科学》2026 十大科学突破公布：AI 变革数学获头号突破，中国团队胶球研究和核光钟研制成果入选十大突破",
+          "title": "世界人工智能合作组织进入实体化运行新阶段，总部设在中国上海，目前有 38 个创始成员国",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 10,
           "hot": null,
           "kw": [
-            "AI"
+            "人工智能"
           ]
         },
         {
-          "title": "福布斯发布 2026 年女运动员收入榜：谷爱凌 2510 万美元位列全球第四，郑钦文 2450 万美元稳居第五",
+          "title": "OpenAI 内部报告称：AI 搞科研开始 “自作主张”，约一半关键操作根本不告诉人类",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 11,
           "hot": null,
-          "kw": []
+          "kw": [
+            "AI"
+          ]
         },
         {
-          "title": "日本央行加息 25 个基点至 1.5%，为近 40 年来首次在同一年内三次加息，利率升至 1995 年以来最高",
+          "title": "最新民调：特朗普在 MAGA 中支持率高达 92%，但近三分之二的忠实支持者认为他对俄 “过于宽容”",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 12,
           "hot": null,
-          "kw": [
-            "央行"
-          ]
+          "kw": []
         },
         {
-          "title": "德国 30 亿欧元补贴新能源汽车引发关注：中国生产车型获补数量超德国本土",
+          "title": "美国科技巨头让 AI “读书”：计划扫描 2000 万册书，整仓采购旧书，把书脊切掉放进扫描仪",
           "url": "",
           "source": "每天60秒",
           "platform": "",
           "rank": 13,
           "hot": null,
           "kw": [
-            "新能源"
+            "AI"
           ]
         },
         {
-          "title": "意大利最新人口数据公布：在意中国籍居民超 31 万，普拉托每 6 人中就有 1 人为中国籍，米兰华人入籍比例仅 0.5%",
+          "title": "日本拟将 65 至 74 岁人群改称 “持续活跃一代”，旨在让人们以更积极的态度看待高龄期",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -144,7 +140,7 @@
           "kw": []
         },
         {
-          "title": "英国首相要废除 700 多年 “祖制”： 用民选参议院取代议会上议院",
+          "title": "美国同意扩大关税退款范围，小型进口商有望获得最高达 300 亿美元的关税退款",
           "url": "",
           "source": "每天60秒",
           "platform": "",
@@ -159,106 +155,106 @@
       "name": "全网热搜",
       "items": [
         {
-          "title": "考研政治",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%94%BF%E6%B2%BB",
+          "title": "考研数学",
+          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6",
           "source": "微博",
           "platform": "微博",
           "rank": 1,
-          "hot": 6195193,
+          "hot": 2983960,
           "desc": "",
           "kw": [
             "考研"
           ]
         },
         {
-          "title": "尊界V800调查结果公布",
-          "url": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83",
+          "title": "星光大赏节目单",
+          "url": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E8%8A%82%E7%9B%AE%E5%8D%95",
           "source": "微博",
           "platform": "微博",
           "rank": 2,
-          "hot": 1547933,
+          "hot": 1341809,
           "desc": "",
           "kw": []
         },
         {
-          "title": "推动农业农村现代化迈出坚实步伐",
-          "url": "https://s.weibo.com/weibo?q=%E6%8E%A8%E5%8A%A8%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E8%BF%88%E5%87%BA%E5%9D%9A%E5%AE%9E%E6%AD%A5%E4%BC%90",
+          "title": "全国高标准农田超10亿亩",
+          "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9",
           "source": "微博",
           "platform": "微博",
           "rank": 3,
-          "hot": 1128935,
+          "hot": 848173,
           "desc": "",
           "kw": []
         },
         {
-          "title": "四部门约谈哈尔滨政府主要负责人",
-          "url": "https://s.weibo.com/weibo?q=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA",
+          "title": "律师解读AG领域直播念不雅ID",
+          "url": "https://s.weibo.com/weibo?q=%E5%BE%8B%E5%B8%88%E8%A7%A3%E8%AF%BBAG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID",
           "source": "微博",
           "platform": "微博",
           "rank": 4,
-          "hot": 799158,
+          "hot": 741743,
           "desc": "",
           "kw": []
         },
         {
-          "title": "世界第一例试管婴儿怎么样了",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "url": "https://s.weibo.com/weibo?q=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95",
           "source": "微博",
           "platform": "微博",
           "rank": 5,
-          "hot": 769577,
+          "hot": 741352,
           "desc": "",
           "kw": []
         },
         {
-          "title": "肖四 押题",
-          "url": "https://s.weibo.com/weibo?q=%E8%82%96%E5%9B%9B%20%E6%8A%BC%E9%A2%98",
+          "title": "白小纯 芭莎男士",
+          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB",
           "source": "微博",
           "platform": "微博",
           "rank": 6,
-          "hot": 738594,
+          "hot": 740570,
           "desc": "",
           "kw": []
         },
         {
-          "title": "顺丰回应王自如丢件",
-          "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E7%8E%8B%E8%87%AA%E5%A6%82%E4%B8%A2%E4%BB%B6",
+          "title": "刘思维发文",
+          "url": "https://s.weibo.com/weibo?q=%E5%88%98%E6%80%9D%E7%BB%B4%E5%8F%91%E6%96%87",
           "source": "微博",
           "platform": "微博",
           "rank": 7,
-          "hot": 713456,
+          "hot": 522841,
           "desc": "",
           "kw": []
         },
         {
-          "title": "考研管综",
-          "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E7%AE%A1%E7%BB%BC",
+          "title": "27考研数学难",
+          "url": "https://s.weibo.com/weibo?q=27%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E9%9A%BE",
           "source": "微博",
           "platform": "微博",
           "rank": 8,
-          "hot": 645407,
+          "hot": 386985,
           "desc": "",
           "kw": [
             "考研"
           ]
         },
         {
-          "title": "王天辰戏外给郭晓婷暖手",
-          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%A4%A9%E8%BE%B0%E6%88%8F%E5%A4%96%E7%BB%99%E9%83%AD%E6%99%93%E5%A9%B7%E6%9A%96%E6%89%8B",
+          "title": "男友和异性抖音养火花该分吗",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%8F%8B%E5%92%8C%E5%BC%82%E6%80%A7%E6%8A%96%E9%9F%B3%E5%85%BB%E7%81%AB%E8%8A%B1%E8%AF%A5%E5%88%86%E5%90%97",
           "source": "微博",
           "platform": "微博",
           "rank": 9,
-          "hot": 513986,
+          "hot": 383519,
           "desc": "",
           "kw": []
         },
         {
-          "title": "漫威提前上映从造势变埋雷",
-          "url": "https://s.weibo.com/weibo?q=%E6%BC%AB%E5%A8%81%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E4%BB%8E%E9%80%A0%E5%8A%BF%E5%8F%98%E5%9F%8B%E9%9B%B7",
+          "title": "特朗普直接表态台湾属于中国",
+          "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B4%E6%8E%A5%E8%A1%A8%E6%80%81%E5%8F%B0%E6%B9%BE%E5%B1%9E%E4%BA%8E%E4%B8%AD%E5%9B%BD",
           "source": "微博",
           "platform": "微博",
           "rank": 10,
-          "hot": 404185,
+          "hot": 380549,
           "desc": "",
           "kw": []
         },
@@ -603,79 +599,78 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "跨越 70 年、约 50 TB 档案失而复得：美国电视台 Nine PBS 两度起诉云存储商后成功取回",
-          "url": "https://www.ithome.com/1/044/414.htm",
+          "title": "还有新机：HTC 海外推出 Wildfire E9 手机，展锐 T7250 配 6GB RAM 售 160 美元",
+          "url": "https://www.ithome.com/1/044/695.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:43:12.000Z",
-          "desc": "<p data-vmark=\"b766\">IT之家 12 月 19 日消息，据外媒 Ars Technica 当地时间 12 月 18 日报道，美国圣路易斯公共电视台 Nine PBS 已找回一批一度无法访问的节目和历史影像，其中包括该台对",
+          "time": "2026-12-20T04:03:50.000Z",
+          "desc": "<p data-vmark=\"ae8b\">IT之家 12 月 20 日消息，HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
-          "url": "https://www.ithome.com/1/044/413.htm",
+          "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+          "url": "https://www.ithome.com/1/044/694.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:42:57.000Z",
-          "desc": "<p data-vmark=\"478d\">IT之家 12 月 19 日消息，英国知名铁路模拟游戏开发商 Dovetail Games 推出圣诞节限时免费“喜加一”活动，原本需要付费购买的《模拟火车经典版（Train Simulator Cl",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
-          "url": "https://www.ithome.com/1/044/412.htm",
-          "source": "IT之家",
-          "time": "2026-12-19T03:35:26.000Z",
-          "desc": "<p data-vmark=\"e97a\">IT之家 12 月 19 日消息，卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。</",
+          "time": "2026-12-20T03:59:43.000Z",
+          "desc": "<p data-vmark=\"4a49\" style=\"text-align: left;\">IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "Steam 喜加一：《吸血鬼幸存者》开发商复古风格派对新作《Vampire Party》首发限免 48 小时",
-          "url": "https://www.ithome.com/1/044/411.htm",
+          "title": "KTC 推出“H24E7-2 代”23.8 英寸显示器：2K 260Hz，859 元",
+          "url": "https://www.ithome.com/1/044/693.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:30:46.000Z",
-          "desc": "<p data-vmark=\"0fbe\">IT之家 12 月 19 日消息，《吸血鬼幸存者》开发商 poncle 于 12 月 18 日在 Steam 平台推出了最多支持 4 人同场游玩的 3D 派对游戏《Vampire Party》。<s",
+          "time": "2026-12-20T03:53:02.000Z",
+          "desc": "<p data-vmark=\"1fe6\">IT之家 12 月 20 日消息，KTC 现已在京东上架 H24E7-2 代 23.8 英寸显示器，该机主打 2K 260Hz，定价为 939 元，首发价 859 元。</p><dir><a hre",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面",
-          "url": "https://www.ithome.com/1/044/410.htm",
+          "title": "华为星芒刘赫：只要不攻击其他消费者，不违反平台要求，大家说啥我都会看",
+          "url": "https://www.ithome.com/1/044/692.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:30:35.000Z",
-          "desc": "<p data-vmark=\"5c4a\">IT之家 12 月 19 日消息，特斯拉现已在美国官网对旗下 Model 3、Model Y 官网产品页面进行重新设计（IT之家注：特斯拉中国官网界面暂未变更）。</p><p style=\"text",
+          "time": "2026-12-20T03:50:17.000Z",
+          "desc": "<p data-vmark=\"b7fa\">IT之家 12 月 20 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。<",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "启境汽车第 10000 台新车交付，短道速滑世界冠军韩天宇成为 GX7 车主",
-          "url": "https://www.ithome.com/1/044/409.htm",
+          "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+          "url": "https://www.ithome.com/1/044/691.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:27:29.000Z",
-          "desc": "<p data-vmark=\"477f\">IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位车主，喜提一辆启境 GX7。</p><p style=\"text-align:",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
-          "url": "https://www.ithome.com/1/044/408.htm",
-          "source": "IT之家",
-          "time": "2026-12-19T03:20:13.000Z",
-          "desc": "<p data-vmark=\"9812\">IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：<strong>从下一代 Opus 模型起，将屏蔽大",
+          "time": "2026-12-20T03:39:54.000Z",
+          "desc": "<p data-vmark=\"0c6b\">IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。</p><p data-vmark=\"2a25\">知名风险",
           "section": "tech",
           "kw": [
-            "大模型",
             "AI"
           ]
         },
         {
-          "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
-          "url": "https://www.ithome.com/1/044/407.htm",
+          "title": "盛色推出“N50Pro7D”23.8 英寸显示器：1080P 300Hz，603 元（国补后 488.7 元）",
+          "url": "https://www.ithome.com/1/044/690.htm",
           "source": "IT之家",
-          "time": "2026-12-19T03:16:05.000Z",
-          "desc": "<p data-vmark=\"86ce\">IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场",
+          "time": "2026-12-20T03:36:45.000Z",
+          "desc": "<p data-vmark=\"c662\">IT之家 12 月 20 日消息，盛色现已在京东上架“N50Pro7D”23.8 英寸显示器，该机主打 1080P 300Hz，<strong>定价为 603 元</strong>，部分地区国补后低",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏",
+          "url": "https://www.ithome.com/1/044/689.htm",
+          "source": "IT之家",
+          "time": "2026-12-20T03:29:21.000Z",
+          "desc": "<p data-vmark=\"0dc8\">IT之家 12 月 20 日消息，网易《逆水寒》手游跨年版本将于 12 月 25 日正式开启，官方日前预热，<strong>香港电影金像奖最佳动作设计得主苏杭，携传奇成家班</strong>，出任《",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜",
+          "url": "https://www.ithome.com/1/044/688.htm",
+          "source": "IT之家",
+          "time": "2026-12-20T03:22:57.000Z",
+          "desc": "<p data-vmark=\"cba6\">IT之家 12 月 20 日消息，据博主 @影总聊智驾 透露，<strong>尚界将退出鸿蒙智行</strong>。博主 @DONG察万象 发文，称上汽加入鸿蒙智行搞尚界，是为了向华为学习如何把 I",
           "section": "tech",
           "kw": []
         }
@@ -844,83 +839,83 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 361,
-          "time": "2026-12-18T23:17:24.000Z",
+          "hot": 546,
+          "time": "2026-12-19T22:47:07.000Z",
           "kw": []
         },
         {
-          "title": "Anna's Archive Torrent Swarm Triage",
-          "url": "https://project-elyx.github.io/ATor/",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 961,
-          "time": "2026-12-18T18:06:01.000Z",
+          "hot": 1205,
+          "time": "2026-12-19T18:29:30.000Z",
           "kw": []
         },
         {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 94,
-          "time": "2026-12-19T01:31:44.000Z",
+          "hot": 117,
+          "time": "2026-12-20T00:59:15.000Z",
           "kw": []
         },
         {
-          "title": "Muse Glimmer 1.5",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 398,
-          "time": "2026-12-18T21:24:54.000Z",
+          "hot": 43,
+          "time": "2026-12-20T02:44:21.000Z",
           "kw": []
         },
         {
-          "title": "Muse Video 2",
-          "url": "https://dev.meta.ai/models/muse-video",
+          "title": "Claudnt: A chatbot that refuses every request",
+          "url": "https://www.daniellitt.com/research-preview/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 71,
-          "time": "2026-12-19T01:23:13.000Z",
+          "hot": 161,
+          "time": "2026-12-20T02:16:33.000Z",
           "kw": []
         },
         {
-          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+          "title": "What code looks like when you're blind",
+          "url": "https://quin.fyi/posts/what-code-looks-like.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 214,
-          "time": "2026-12-18T20:56:56.000Z",
+          "hot": 260,
+          "time": "2026-12-19T14:10:05.000Z",
           "kw": []
         },
         {
-          "title": "Ask HN: How can one help improve open models?",
-          "url": "https://news.ycombinator.com/item?id=50960937",
+          "title": "City Wikis could make the internet kinda fun again",
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 50,
-          "time": "2026-12-19T03:07:18.000Z",
+          "hot": 220,
+          "time": "2026-12-18T18:47:10.000Z",
           "kw": []
         },
         {
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://github.com/V3sr/chonk.cpp",
+          "title": "The idea was so cool I just had to try it",
+          "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 242,
-          "time": "2026-12-18T19:57:18.000Z",
+          "hot": 30,
+          "time": "2026-12-17T13:20:14.000Z",
           "kw": []
         }
       ]
@@ -979,7 +974,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "This operation was aborted"
+      "error": "HTTP 503"
     },
     {
       "id": "hn",
@@ -987,5 +982,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 12
+  "keywordHits": 10
 }
