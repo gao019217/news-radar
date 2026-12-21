@@ -1,151 +1,336 @@
 {
-  "generatedAt": "2026-12-20T04:07:08.884Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-21T04:39:42.293Z",
+  "date": "2026-12-21",
   "total": 87,
   "sections": [
     {
-      "id": "daily",
-      "name": "每日要闻",
+      "id": "tech",
+      "name": "科技与产业",
       "items": [
         {
-          "title": "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 1,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 2,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 3,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 4,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 5,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新方法，可准确检出猪鸭鸡成分含量",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 6,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "前 11 月证券交易印花税收入 2675 亿元，同比增长 44.2%，距 2022 年峰值 2759 亿元仅差 84 亿元",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 7,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "国内金饰克价跌至 1106 元，较年内高点跌去 607 元",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 8,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "我国刷新超导温度纪录，从零下 269℃ 到逼近 0℃，人类探索了 115 年",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 9,
-          "hot": null,
-          "kw": []
-        },
-        {
-          "title": "世界人工智能合作组织进入实体化运行新阶段，总部设在中国上海，目前有 38 个创始成员国",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 10,
-          "hot": null,
+          "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
+          "url": "https://www.ithome.com/1/044/986.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T04:15:14.000Z",
+          "desc": "<p data-vmark=\"a2c1\">IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。</p><p data-vmark=\"c6f1\">报道援引一位长期关注科技行",
+          "section": "tech",
           "kw": [
-            "人工智能"
+            "大模型"
           ]
         },
         {
-          "title": "OpenAI 内部报告称：AI 搞科研开始 “自作主张”，约一半关键操作根本不告诉人类",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 11,
-          "hot": null,
+          "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
+          "url": "https://www.ithome.com/1/044/985.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T04:08:39.000Z",
+          "desc": "<p data-vmark=\"d91b\">IT之家 12 月 21 日消息，两周前，YouTube 博主 AnotherFunkingGamer 发现了一件怪事。由 Psygnosis 开发的 PS1 游戏《Team Buddies》竟然登",
+          "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "最新民调：特朗普在 MAGA 中支持率高达 92%，但近三分之二的忠实支持者认为他对俄 “过于宽容”",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 12,
-          "hot": null,
+          "title": "ENERMAX 推出 PlatiCore 850W 铂金电源：标准尺寸 ATX 全模组，599 元起",
+          "url": "https://www.ithome.com/1/044/983.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T04:03:46.000Z",
+          "desc": "<p data-vmark=\"d98e\">IT之家 12 月 21 日消息，ENERMAX（保锐 / 安耐美）近日在电商平台上架了 PlatiCore 850W 电源。这一型号基于标准 ATX 外形规格，配备全模组线材，获得 80 PLUS",
+          "section": "tech",
           "kw": []
         },
         {
-          "title": "美国科技巨头让 AI “读书”：计划扫描 2000 万册书，整仓采购旧书，把书脊切掉放进扫描仪",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 13,
-          "hot": null,
+          "title": "八位堂预热 CES 2027 手柄新品：支持 XBOX / 任天堂 2 种 ABXY 布局切换",
+          "url": "https://www.ithome.com/1/044/981.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T03:45:50.000Z",
+          "desc": "<p data-vmark=\"aca3\">IT之家 12 月 21 日消息，八位堂 (8BitDo) 本月 19 日放出 CES 2027 新品预告，展示了一款即将推出的非对称式设计手柄控制器新品。</p><p data-vmark=\"62",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "OPPO 晕动舒缓白皮书发布：车内看屏易头晕，根源在于视觉与前庭系统的信号错位",
+          "url": "https://www.ithome.com/1/044/980.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T03:42:30.000Z",
+          "desc": "<p data-vmark=\"fbb4\">IT之家 12 月 21 日消息，据 OPPODAILY 消息，OPPO 与上汽集团、浙江大学、同济大学近日联合发布《晕动舒缓白皮书》，系统梳理晕动症的产生机理与相关核心技术。</p><p data",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "《GTA 6》非官方 Linux 移植版在 AMD 平台平均帧率突破 30fps，可玩性评分达 97.2%",
+          "url": "https://www.ithome.com/1/044/979.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T03:38:35.000Z",
+          "desc": "<p data-vmark=\"bbf3\">IT之家 12 月 21 日消息，《GTA 6》非官方 PC 移植项目持续取得显著进展，一款名为 PengVIn 的 Linux 独占移植项目，如今在 AMD 硬件平台上的平均帧率已超过 30fps",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "微软 Windows NT 4.0 的 AVI 驱动暗藏彩蛋，按 2-4-2 节奏点击可唤出开发人员名单",
+          "url": "https://www.ithome.com/1/044/977.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T03:37:48.000Z",
+          "desc": "<p data-vmark=\"827a\">IT之家 12 月 21 日消息，Hacker News 用户 bienestre 今日发帖称，他在微软 Windows NT 4.0 的 AVI 视频播放驱动中发现了一处隐藏彩蛋。<strong>",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "荣耀平板 X10 Note 亮相：7.5 英寸大直屏、双扬声器 400% 大音量模式",
+          "url": "https://www.ithome.com/1/044/976.htm",
+          "source": "IT之家",
+          "time": "2026-12-21T03:27:36.000Z",
+          "desc": "<p data-vmark=\"93b8\">IT之家 12 月 21 日消息，荣耀官方今日正式开启了对荣耀平板 X10 Note 的预热，新机今日正式亮相。</p><p style=\"text-align: center;\" data-vma",
+          "section": "tech",
+          "kw": []
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "时政要闻",
+      "items": [
+        {
+          "title": "学习卡丨“人不负青山，青山定不负人”",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494898.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "生态环境是关系党的使命宗旨的重大政治问题，也是关系民生的重大社会问题。 习近平总书记多次指出，必须站在中华民族永续发展根本大计的高度，尊重自然、顺应自然、保护自然，建设人与自然和谐共生的现代化，建设望得见山、看得见水、记得住乡愁的美丽中国。",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "镜观·足迹｜呵护千山万水 擘画永续发展",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494899.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "大美中国，江山如画。 党的十八大以来，习近平总书记的考察足迹遍及神州大地。祁连山麓、坝上林海，秦岭深处、黄河之滨，总书记在大江奔涌处谋划千秋大计，在山川锦绣间擘画生态蓝图。一系列重要论述，为新时代生态文明建设提供了根本遵循和行动指南。 世界",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "学习手记 | “环境就是民生”",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494900.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "6月5日是世界环境日，也是我国环境保护法确立的环境日。 22年前的这一天，在时任浙江省委书记习近平部署推动下，以农村人居环境整治为重点的“千万工程”启动。 当时，习近平同志担任浙江省委书记刚半年多，工作千头万绪。他何以将农村人居环境整治作为",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "刘国中在安徽调研时强调 全力以赴夺取夏粮丰收 全面打牢秋粮生产基础",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494881.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社合肥6月5日电 中共中央政治局委员、国务院副总理刘国中3日至5日到安徽调研“三夏”农业生产工作。他强调，要深入学习贯彻习近平总书记关于国家粮食安全的重要论述，按照党中央、国务院部署，扛稳政治责任，毫不放松抓好夏收夏种夏管，全力以赴夺取",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "韩正会见中美高级别二轨对话美方代表团",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494879.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电 6月5日，国家副主席韩正在北京会见中美高级别二轨对话美方代表团。 韩正表示，中美关系是当今世界最重要的双边关系之一。当前，中美关系处于关键历史节点。中美相互尊重、和平共处、合作共赢，不仅有利于两国，也有利于世界和平与发",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "国务院印发《关于开展第四次全国农业普查的通知》",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494878.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电 国务院日前印发《关于开展第四次全国农业普查的通知》（以下简称《通知》）。根据《中华人民共和国统计法》和《全国农业普查条例》规定，国务院决定于2026年开展第四次全国农业普查。 《通知》强调，第四次全国农业普查是在以中国",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "中央军委主席习近平签署命令 发布《军事设施建设条例》",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1024-40494849.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电 中央军委主席习近平日前签署命令，发布《军事设施建设条例》，自2025年8月1日起施行。 条例深入贯彻习近平强军思想，深入贯彻新时代军事战略方针，聚焦服务备战打仗，适应新的领导指挥体制和保障模式，科学规范军事设施建设的基",
+          "section": "policy",
+          "kw": []
+        },
+        {
+          "title": "丁薛祥在山西调研时强调 守好公平公正“生命线” 确保实现“平安高考”目标",
+          "url": "http://politics.people.com.cn/n1/2025/0605/c1024-40494847.html",
+          "source": "人民网·时政",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社太原6月5日电 6月3日至4日，中共中央政治局常委、国务院副总理丁薛祥在山西调研高考组织保障和能源改革发展等工作。 丁薛祥首先前往山西省招生考试管理中心和太原市晋源区实验中学考点，听取高考工作情况汇报，实地察看考务组织各环节工作情况。",
+          "section": "policy",
+          "kw": []
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "财政与财经",
+      "items": [
+        {
+          "title": "首批全国38个零售业创新提升试点城市名单公布",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494880.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电（记者谢希瑶）商务部等5部门办公厅近日印发通知，确定第一批全国零售业创新提升试点城市共38个。通知及名单5日对外发布。 据介绍，这38个试点城市根据此前商务部等部门印发的《零售业创新提升工程实施方案》要求，在各地申报试点",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "中国人民银行将开展1万亿元买断式逆回购操作",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494893.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电（记者任军、吴雨）中国人民银行5日发布公告称，为保持银行体系流动性充裕，6月6日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展1万亿元买断式逆回购操作，期限为3个月（91天）。 东方金诚首席宏观分析师王青说，",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "层高不低于3米！新规范如何让住宅更“宜居”？",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494753.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "人民网北京6月5日电 （记者王连香）今日，住房和城乡建设部召开新闻发布会，介绍《住宅项目规范》（以下简称《规范》）实施有关情况。会上，住房和城乡建设部标准定额司司长姚天玮指出，建“好房子”不等同于建“大房子”“贵房子”，而是要通过好的设计、",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "体育精神赋能 乳制品行业推动品质提升",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494877.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "人民网北京6月5日电 （记者夏晓伦）近年来，中国乳制品行业在政策引导、消费升级与技术革新的多重驱动下，正经历深度变革。从奶源基地建设到产品结构优化，从技术升级到国际竞争力提升，行业在挑战中孕育着新机遇。 与此同时，行业供需结构正加速调整。数",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "商务部回应汽车行业“内卷”：配合相关部门加强综合整治与合规引导",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494874.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社北京6月5日电（记者谢希瑶）商务部新闻发言人何咏前5日表示，针对当前汽车行业存在的“内卷式”竞争现象，商务部将积极配合相关部门，加强综合整治与合规引导，维护公平竞争市场秩序，促进行业健康发展。 在商务部当天举行的例行新闻发布会上，有记",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "我国认证认可检验检测行业发展质量实现整体提升",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494876.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "新华社上海6月5日电 题：我国认证认可检验检测行业发展质量实现整体提升 新华社记者赵文君、程思琪 2024年，实施强制性产品认证（CCC认证）产品联网核查2.4亿次，拦截无证商品信息1315万次；制定6类工业机器人检验检测方法、3项工业机器",
+          "section": "finance",
+          "kw": []
+        },
+        {
+          "title": "滴滴程维：将持续发挥稳就业、促消费作用",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494850.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "6月5日，滴滴在其官网发布2025年一季度业绩报告，业务持续稳健增长。 报告显示，一季度，包括中国出行和国际业务在内的核心平台订单量为42.47亿单，较去年同期增长13.4%。其中，中国出行总订单量为32.58亿单，较去年同期增长10.3%",
+          "section": "finance",
+          "kw": [
+            "就业"
+          ]
+        },
+        {
+          "title": "数说生态美 共赏美丽中国新画卷",
+          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494620.html",
+          "source": "人民网·财经",
+          "time": "2025-06-05T00:00:00.000Z",
+          "desc": "文字来源：《2024中国生态环境状况公报》、生态环境部 图片来源：视觉中国 文案/海报：王仁宏",
+          "section": "finance",
+          "kw": []
+        }
+      ]
+    },
+    {
+      "id": "tech-en",
+      "name": "海外技术热点",
+      "items": [
+        {
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 653,
+          "time": "2026-12-20T23:50:36.000Z",
+          "kw": []
+        },
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 326,
+          "time": "2026-12-21T00:41:17.000Z",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "日本拟将 65 至 74 岁人群改称 “持续活跃一代”，旨在让人们以更积极的态度看待高龄期",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 14,
-          "hot": null,
+          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 95,
+          "time": "2026-12-21T01:58:31.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 36,
+          "time": "2026-12-21T03:14:44.000Z",
           "kw": []
         },
         {
-          "title": "美国同意扩大关税退款范围，小型进口商有望获得最高达 300 亿美元的关税退款",
-          "url": "",
-          "source": "每天60秒",
-          "platform": "",
-          "rank": 15,
-          "hot": null,
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 573,
+          "time": "2026-12-20T19:52:05.000Z",
+          "kw": []
+        },
+        {
+          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 103,
+          "time": "2026-12-21T00:22:16.000Z",
+          "kw": []
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 223,
+          "time": "2026-12-21T01:30:52.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 436,
+          "time": "2026-12-20T15:06:01.000Z",
           "kw": []
         }
       ]
@@ -164,7 +349,8 @@
           "desc": "",
           "kw": [
             "考研"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "星光大赏节目单",
@@ -174,7 +360,8 @@
           "rank": 2,
           "hot": 1341809,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "全国高标准农田超10亿亩",
@@ -184,7 +371,8 @@
           "rank": 3,
           "hot": 848173,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "律师解读AG领域直播念不雅ID",
@@ -194,7 +382,8 @@
           "rank": 4,
           "hot": 741743,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
@@ -204,7 +393,8 @@
           "rank": 5,
           "hot": 741352,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "白小纯 芭莎男士",
@@ -214,7 +404,8 @@
           "rank": 6,
           "hot": 740570,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "刘思维发文",
@@ -224,7 +415,8 @@
           "rank": 7,
           "hot": 522841,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "27考研数学难",
@@ -236,7 +428,8 @@
           "desc": "",
           "kw": [
             "考研"
-          ]
+          ],
+          "stale": true
         },
         {
           "title": "男友和异性抖音养火花该分吗",
@@ -246,7 +439,8 @@
           "rank": 9,
           "hot": 383519,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "特朗普直接表态台湾属于中国",
@@ -256,7 +450,8 @@
           "rank": 10,
           "hot": 380549,
           "desc": "",
-          "kw": []
+          "kw": [],
+          "stale": true
         },
         {
           "title": "政治局定调2027年经济工作，强调「把实施扩大内需战略和就业优先战略摆在突出位置」，哪些信息值得关注？",
@@ -595,360 +790,185 @@
       ]
     },
     {
-      "id": "tech",
-      "name": "科技与产业",
+      "id": "daily",
+      "name": "每日要闻",
       "items": [
         {
-          "title": "还有新机：HTC 海外推出 Wildfire E9 手机，展锐 T7250 配 6GB RAM 售 160 美元",
-          "url": "https://www.ithome.com/1/044/695.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T04:03:50.000Z",
-          "desc": "<p data-vmark=\"ae8b\">IT之家 12 月 20 日消息，HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E",
-          "section": "tech",
+          "title": "南方大范围雨雪开始减弱，20 日至 21 日多地气温将创今年下半年来新低，之后将明显回升",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 1,
+          "hot": null,
           "kw": []
         },
         {
-          "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
-          "url": "https://www.ithome.com/1/044/694.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:59:43.000Z",
-          "desc": "<p data-vmark=\"4a49\" style=\"text-align: left;\">IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发",
-          "section": "tech",
+          "title": "国家能源局：光伏今年内已成装机第一大电源，预计年底将达 13.8 亿千瓦",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 2,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "多数 985 高校已出现本研倒挂现象，研究生 8 年扩招超 70%",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 3,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "多家企业推行每周 4.5 天工作制，多地鼓励休一周休 2.5 天",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 4,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "空中 Wi-Fi 免费使用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 5,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "再也不能用鸭肉串冒充羊肉串了：市场监管总局发布新方法，可准确检出猪鸭鸡成分含量",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 6,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "前 11 月证券交易印花税收入 2675 亿元，同比增长 44.2%，距 2022 年峰值 2759 亿元仅差 84 亿元",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 7,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "国内金饰克价跌至 1106 元，较年内高点跌去 607 元",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 8,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "我国刷新超导温度纪录，从零下 269℃ 到逼近 0℃，人类探索了 115 年",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 9,
+          "hot": null,
+          "kw": []
+        },
+        {
+          "title": "世界人工智能合作组织进入实体化运行新阶段，总部设在中国上海，目前有 38 个创始成员国",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 10,
+          "hot": null,
+          "kw": [
+            "人工智能"
+          ]
+        },
+        {
+          "title": "OpenAI 内部报告称：AI 搞科研开始 “自作主张”，约一半关键操作根本不告诉人类",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 11,
+          "hot": null,
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "KTC 推出“H24E7-2 代”23.8 英寸显示器：2K 260Hz，859 元",
-          "url": "https://www.ithome.com/1/044/693.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:53:02.000Z",
-          "desc": "<p data-vmark=\"1fe6\">IT之家 12 月 20 日消息，KTC 现已在京东上架 H24E7-2 代 23.8 英寸显示器，该机主打 2K 260Hz，定价为 939 元，首发价 859 元。</p><dir><a hre",
-          "section": "tech",
+          "title": "最新民调：特朗普在 MAGA 中支持率高达 92%，但近三分之二的忠实支持者认为他对俄 “过于宽容”",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 12,
+          "hot": null,
           "kw": []
         },
         {
-          "title": "华为星芒刘赫：只要不攻击其他消费者，不违反平台要求，大家说啥我都会看",
-          "url": "https://www.ithome.com/1/044/692.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:50:17.000Z",
-          "desc": "<p data-vmark=\"b7fa\">IT之家 12 月 20 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。<",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
-          "url": "https://www.ithome.com/1/044/691.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:39:54.000Z",
-          "desc": "<p data-vmark=\"0c6b\">IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。</p><p data-vmark=\"2a25\">知名风险",
-          "section": "tech",
+          "title": "美国科技巨头让 AI “读书”：计划扫描 2000 万册书，整仓采购旧书，把书脊切掉放进扫描仪",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 13,
+          "hot": null,
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "盛色推出“N50Pro7D”23.8 英寸显示器：1080P 300Hz，603 元（国补后 488.7 元）",
-          "url": "https://www.ithome.com/1/044/690.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:36:45.000Z",
-          "desc": "<p data-vmark=\"c662\">IT之家 12 月 20 日消息，盛色现已在京东上架“N50Pro7D”23.8 英寸显示器，该机主打 1080P 300Hz，<strong>定价为 603 元</strong>，部分地区国补后低",
-          "section": "tech",
+          "title": "日本拟将 65 至 74 岁人群改称 “持续活跃一代”，旨在让人们以更积极的态度看待高龄期",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 14,
+          "hot": null,
           "kw": []
         },
         {
-          "title": "网易《逆水寒》手游官宣携手成家班，把伞作为武器带进游戏",
-          "url": "https://www.ithome.com/1/044/689.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:29:21.000Z",
-          "desc": "<p data-vmark=\"0dc8\">IT之家 12 月 20 日消息，网易《逆水寒》手游跨年版本将于 12 月 25 日正式开启，官方日前预热，<strong>香港电影金像奖最佳动作设计得主苏杭，携传奇成家班</strong>，出任《",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "再传尚界将退出鸿蒙智行，微博 CEO 王高飞在线吃瓜",
-          "url": "https://www.ithome.com/1/044/688.htm",
-          "source": "IT之家",
-          "time": "2026-12-20T03:22:57.000Z",
-          "desc": "<p data-vmark=\"cba6\">IT之家 12 月 20 日消息，据博主 @影总聊智驾 透露，<strong>尚界将退出鸿蒙智行</strong>。博主 @DONG察万象 发文，称上汽加入鸿蒙智行搞尚界，是为了向华为学习如何把 I",
-          "section": "tech",
+          "title": "美国同意扩大关税退款范围，小型进口商有望获得最高达 300 亿美元的关税退款",
+          "url": "",
+          "source": "每天60秒",
+          "platform": "",
+          "rank": 15,
+          "hot": null,
           "kw": []
         }
-      ]
-    },
-    {
-      "id": "policy",
-      "name": "时政要闻",
-      "items": [
-        {
-          "title": "学习卡丨“人不负青山，青山定不负人”",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494898.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "生态环境是关系党的使命宗旨的重大政治问题，也是关系民生的重大社会问题。 习近平总书记多次指出，必须站在中华民族永续发展根本大计的高度，尊重自然、顺应自然、保护自然，建设人与自然和谐共生的现代化，建设望得见山、看得见水、记得住乡愁的美丽中国。",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "镜观·足迹｜呵护千山万水 擘画永续发展",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494899.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "大美中国，江山如画。 党的十八大以来，习近平总书记的考察足迹遍及神州大地。祁连山麓、坝上林海，秦岭深处、黄河之滨，总书记在大江奔涌处谋划千秋大计，在山川锦绣间擘画生态蓝图。一系列重要论述，为新时代生态文明建设提供了根本遵循和行动指南。 世界",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "学习手记 | “环境就是民生”",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494900.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "6月5日是世界环境日，也是我国环境保护法确立的环境日。 22年前的这一天，在时任浙江省委书记习近平部署推动下，以农村人居环境整治为重点的“千万工程”启动。 当时，习近平同志担任浙江省委书记刚半年多，工作千头万绪。他何以将农村人居环境整治作为",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "刘国中在安徽调研时强调 全力以赴夺取夏粮丰收 全面打牢秋粮生产基础",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494881.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社合肥6月5日电 中共中央政治局委员、国务院副总理刘国中3日至5日到安徽调研“三夏”农业生产工作。他强调，要深入学习贯彻习近平总书记关于国家粮食安全的重要论述，按照党中央、国务院部署，扛稳政治责任，毫不放松抓好夏收夏种夏管，全力以赴夺取",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "韩正会见中美高级别二轨对话美方代表团",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494879.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电 6月5日，国家副主席韩正在北京会见中美高级别二轨对话美方代表团。 韩正表示，中美关系是当今世界最重要的双边关系之一。当前，中美关系处于关键历史节点。中美相互尊重、和平共处、合作共赢，不仅有利于两国，也有利于世界和平与发",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "国务院印发《关于开展第四次全国农业普查的通知》",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1001-40494878.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电 国务院日前印发《关于开展第四次全国农业普查的通知》（以下简称《通知》）。根据《中华人民共和国统计法》和《全国农业普查条例》规定，国务院决定于2026年开展第四次全国农业普查。 《通知》强调，第四次全国农业普查是在以中国",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "中央军委主席习近平签署命令 发布《军事设施建设条例》",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1024-40494849.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电 中央军委主席习近平日前签署命令，发布《军事设施建设条例》，自2025年8月1日起施行。 条例深入贯彻习近平强军思想，深入贯彻新时代军事战略方针，聚焦服务备战打仗，适应新的领导指挥体制和保障模式，科学规范军事设施建设的基",
-          "section": "policy",
-          "kw": []
-        },
-        {
-          "title": "丁薛祥在山西调研时强调 守好公平公正“生命线” 确保实现“平安高考”目标",
-          "url": "http://politics.people.com.cn/n1/2025/0605/c1024-40494847.html",
-          "source": "人民网·时政",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社太原6月5日电 6月3日至4日，中共中央政治局常委、国务院副总理丁薛祥在山西调研高考组织保障和能源改革发展等工作。 丁薛祥首先前往山西省招生考试管理中心和太原市晋源区实验中学考点，听取高考工作情况汇报，实地察看考务组织各环节工作情况。",
-          "section": "policy",
-          "kw": []
-        }
-      ]
-    },
-    {
-      "id": "finance",
-      "name": "财政与财经",
-      "items": [
-        {
-          "title": "首批全国38个零售业创新提升试点城市名单公布",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494880.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电（记者谢希瑶）商务部等5部门办公厅近日印发通知，确定第一批全国零售业创新提升试点城市共38个。通知及名单5日对外发布。 据介绍，这38个试点城市根据此前商务部等部门印发的《零售业创新提升工程实施方案》要求，在各地申报试点",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "中国人民银行将开展1万亿元买断式逆回购操作",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494893.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电（记者任军、吴雨）中国人民银行5日发布公告称，为保持银行体系流动性充裕，6月6日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展1万亿元买断式逆回购操作，期限为3个月（91天）。 东方金诚首席宏观分析师王青说，",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "层高不低于3米！新规范如何让住宅更“宜居”？",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494753.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "人民网北京6月5日电 （记者王连香）今日，住房和城乡建设部召开新闻发布会，介绍《住宅项目规范》（以下简称《规范》）实施有关情况。会上，住房和城乡建设部标准定额司司长姚天玮指出，建“好房子”不等同于建“大房子”“贵房子”，而是要通过好的设计、",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "体育精神赋能 乳制品行业推动品质提升",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494877.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "人民网北京6月5日电 （记者夏晓伦）近年来，中国乳制品行业在政策引导、消费升级与技术革新的多重驱动下，正经历深度变革。从奶源基地建设到产品结构优化，从技术升级到国际竞争力提升，行业在挑战中孕育着新机遇。 与此同时，行业供需结构正加速调整。数",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "商务部回应汽车行业“内卷”：配合相关部门加强综合整治与合规引导",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494874.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社北京6月5日电（记者谢希瑶）商务部新闻发言人何咏前5日表示，针对当前汽车行业存在的“内卷式”竞争现象，商务部将积极配合相关部门，加强综合整治与合规引导，维护公平竞争市场秩序，促进行业健康发展。 在商务部当天举行的例行新闻发布会上，有记",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "我国认证认可检验检测行业发展质量实现整体提升",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494876.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "新华社上海6月5日电 题：我国认证认可检验检测行业发展质量实现整体提升 新华社记者赵文君、程思琪 2024年，实施强制性产品认证（CCC认证）产品联网核查2.4亿次，拦截无证商品信息1315万次；制定6类工业机器人检验检测方法、3项工业机器",
-          "section": "finance",
-          "kw": []
-        },
-        {
-          "title": "滴滴程维：将持续发挥稳就业、促消费作用",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494850.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "6月5日，滴滴在其官网发布2025年一季度业绩报告，业务持续稳健增长。 报告显示，一季度，包括中国出行和国际业务在内的核心平台订单量为42.47亿单，较去年同期增长13.4%。其中，中国出行总订单量为32.58亿单，较去年同期增长10.3%",
-          "section": "finance",
-          "kw": [
-            "就业"
-          ]
-        },
-        {
-          "title": "数说生态美 共赏美丽中国新画卷",
-          "url": "http://finance.people.com.cn/n1/2025/0605/c1004-40494620.html",
-          "source": "人民网·财经",
-          "time": "2025-06-05T00:00:00.000Z",
-          "desc": "文字来源：《2024中国生态环境状况公报》、生态环境部 图片来源：视觉中国 文案/海报：王仁宏",
-          "section": "finance",
-          "kw": []
-        }
-      ]
-    },
-    {
-      "id": "tech-en",
-      "name": "海外技术热点",
-      "items": [
-        {
-          "title": "Don't pay Claude API rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 546,
-          "time": "2026-12-19T22:47:07.000Z",
-          "kw": []
-        },
-        {
-          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-          "url": "https://news.ycombinator.com/item?id=50968353",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 1205,
-          "time": "2026-12-19T18:29:30.000Z",
-          "kw": []
-        },
-        {
-          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 117,
-          "time": "2026-12-20T00:59:15.000Z",
-          "kw": []
-        },
-        {
-          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 43,
-          "time": "2026-12-20T02:44:21.000Z",
-          "kw": []
-        },
-        {
-          "title": "Claudnt: A chatbot that refuses every request",
-          "url": "https://www.daniellitt.com/research-preview/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 161,
-          "time": "2026-12-20T02:16:33.000Z",
-          "kw": []
-        },
-        {
-          "title": "What code looks like when you're blind",
-          "url": "https://quin.fyi/posts/what-code-looks-like.html",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 260,
-          "time": "2026-12-19T14:10:05.000Z",
-          "kw": []
-        },
-        {
-          "title": "City Wikis could make the internet kinda fun again",
-          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 220,
-          "time": "2026-12-18T18:47:10.000Z",
-          "kw": []
-        },
-        {
-          "title": "The idea was so cool I just had to try it",
-          "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 30,
-          "time": "2026-12-17T13:20:14.000Z",
-          "kw": []
-        }
-      ]
+      ],
+      "stale": true,
+      "updatedAt": "2026-12-20T04:07:08.884Z"
     }
   ],
   "sources": [
     {
       "id": "daily",
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "hot:weibo",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "id": "hot:zhihu",
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 限流"
+      "error": "HTTP 403"
     },
     {
       "id": "hot:douyin",
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 限流"
+      "error": "HTTP 403"
     },
     {
       "id": "hot:toutiao",
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 限流"
+      "error": "HTTP 403"
     },
     {
       "id": "feed:36氪",
@@ -982,5 +1002,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 10
+  "keywordHits": 13
 }
