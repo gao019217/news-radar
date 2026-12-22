@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T04:39:42.293Z",
-  "date": "2026-12-21",
+  "generatedAt": "2026-12-22T05:56:45.799Z",
+  "date": "2026-12-22",
   "total": 87,
   "sections": [
     {
@@ -8,78 +8,78 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "小米 MiMo 大模型被曝谋求独立融资上市，雷军亲自出马拉投资",
-          "url": "https://www.ithome.com/1/044/986.htm",
+          "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
+          "url": "https://www.ithome.com/1/045/563.htm",
           "source": "IT之家",
-          "time": "2026-12-21T04:15:14.000Z",
-          "desc": "<p data-vmark=\"a2c1\">IT之家 12 月 21 日消息，据白鲸实验室今日报道，今年 11 月中旬，小米大模型 MiMo 被曝出正在谋求独立融资。</p><p data-vmark=\"c6f1\">报道援引一位长期关注科技行",
+          "time": "2026-12-22T05:28:05.000Z",
+          "desc": "<p data-vmark=\"a130\">IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。</p><h2 da",
           "section": "tech",
-          "kw": [
-            "大模型"
-          ]
+          "kw": []
         },
         {
-          "title": "两款 PS1 老游戏悄然现身 Steam：原开发商不见踪影，玩家质疑有人用 AI 重编译制作",
-          "url": "https://www.ithome.com/1/044/985.htm",
+          "title": "校园 AI 假条陡增，韩国加强管控",
+          "url": "https://www.ithome.com/1/045/562.htm",
           "source": "IT之家",
-          "time": "2026-12-21T04:08:39.000Z",
-          "desc": "<p data-vmark=\"d91b\">IT之家 12 月 21 日消息，两周前，YouTube 博主 AnotherFunkingGamer 发现了一件怪事。由 Psygnosis 开发的 PS1 游戏《Team Buddies》竟然登",
+          "time": "2026-12-22T05:19:19.000Z",
+          "desc": "<p data-vmark=\"5b92\">IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现，<strong>越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可<",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "ENERMAX 推出 PlatiCore 850W 铂金电源：标准尺寸 ATX 全模组，599 元起",
-          "url": "https://www.ithome.com/1/044/983.htm",
+          "title": "美国三大传统电信运营商选定首个设备直连卫星网络战略合作伙伴 AST SpaceMobile",
+          "url": "https://www.ithome.com/1/045/560.htm",
           "source": "IT之家",
-          "time": "2026-12-21T04:03:46.000Z",
-          "desc": "<p data-vmark=\"d98e\">IT之家 12 月 21 日消息，ENERMAX（保锐 / 安耐美）近日在电商平台上架了 PlatiCore 850W 电源。这一型号基于标准 ATX 外形规格，配备全模组线材，获得 80 PLUS",
+          "time": "2026-12-22T05:12:39.000Z",
+          "desc": "<p data-vmark=\"f433\">IT之家 12 月 22 日消息，美国星基蜂窝网络企业 AST SpaceMobile 当地时间 21 日宣布，美国三大传统电信运营商 (AT&amp;T, T-Mobile, Verizon) 合",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "八位堂预热 CES 2027 手柄新品：支持 XBOX / 任天堂 2 种 ABXY 布局切换",
-          "url": "https://www.ithome.com/1/044/981.htm",
+          "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
+          "url": "https://www.ithome.com/1/045/559.htm",
           "source": "IT之家",
-          "time": "2026-12-21T03:45:50.000Z",
-          "desc": "<p data-vmark=\"aca3\">IT之家 12 月 21 日消息，八位堂 (8BitDo) 本月 19 日放出 CES 2027 新品预告，展示了一款即将推出的非对称式设计手柄控制器新品。</p><p data-vmark=\"62",
+          "time": "2026-12-22T05:08:10.000Z",
+          "desc": "<p data-vmark=\"dd93\">IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化，<strong>初步测试结果显示",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "OPPO 晕动舒缓白皮书发布：车内看屏易头晕，根源在于视觉与前庭系统的信号错位",
-          "url": "https://www.ithome.com/1/044/980.htm",
+          "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+          "url": "https://www.ithome.com/1/045/558.htm",
           "source": "IT之家",
-          "time": "2026-12-21T03:42:30.000Z",
-          "desc": "<p data-vmark=\"fbb4\">IT之家 12 月 21 日消息，据 OPPODAILY 消息，OPPO 与上汽集团、浙江大学、同济大学近日联合发布《晕动舒缓白皮书》，系统梳理晕动症的产生机理与相关核心技术。</p><p data",
+          "time": "2026-12-22T04:48:58.000Z",
+          "desc": "<p data-vmark=\"6cb0\">IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，<strong>他已收到特斯拉发来的",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "《GTA 6》非官方 Linux 移植版在 AMD 平台平均帧率突破 30fps，可玩性评分达 97.2%",
-          "url": "https://www.ithome.com/1/044/979.htm",
+          "title": "手慢无：苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元",
+          "url": "https://www.ithome.com/1/045/557.htm",
           "source": "IT之家",
-          "time": "2026-12-21T03:38:35.000Z",
-          "desc": "<p data-vmark=\"bbf3\">IT之家 12 月 21 日消息，《GTA 6》非官方 PC 移植项目持续取得显著进展，一款名为 PengVIn 的 Linux 独占移植项目，如今在 AMD 硬件平台上的平均帧率已超过 30fps",
+          "time": "2026-12-22T04:46:36.000Z",
+          "desc": "<p data-vmark=\"ab12\">IT之家 12 月 22 日消息，“AppStore 充值卡”公众号今天（12 月 22 日）发布公告，宣布启动新一轮充值优惠活动，<strong>充值 50~1,000 元，可以额外获得 10% ",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "微软 Windows NT 4.0 的 AVI 驱动暗藏彩蛋，按 2-4-2 节奏点击可唤出开发人员名单",
-          "url": "https://www.ithome.com/1/044/977.htm",
+          "title": "九年三度追投，蔚来与光谷洽谈新能源零部件制造基地项目",
+          "url": "https://www.ithome.com/1/045/556.htm",
           "source": "IT之家",
-          "time": "2026-12-21T03:37:48.000Z",
-          "desc": "<p data-vmark=\"827a\">IT之家 12 月 21 日消息，Hacker News 用户 bienestre 今日发帖称，他在微软 Windows NT 4.0 的 AVI 视频播放驱动中发现了一处隐藏彩蛋。<strong>",
+          "time": "2026-12-22T04:37:45.000Z",
+          "desc": "<p data-vmark=\"6aac\">IT之家 12 月 22 日消息，“中国光谷”公众号今天（22 日）上午发文披露，蔚来正与光谷洽谈<strong>新能源零部件制造基地项目</strong>。这是继蔚来能源总部、蔚能之后，蔚来在光谷",
           "section": "tech",
-          "kw": []
+          "kw": [
+            "新能源"
+          ]
         },
         {
-          "title": "荣耀平板 X10 Note 亮相：7.5 英寸大直屏、双扬声器 400% 大音量模式",
-          "url": "https://www.ithome.com/1/044/976.htm",
+          "title": "法国一银行遭黑客入侵，检方初步估算损失达 2.2 亿欧元",
+          "url": "https://www.ithome.com/1/045/554.htm",
           "source": "IT之家",
-          "time": "2026-12-21T03:27:36.000Z",
-          "desc": "<p data-vmark=\"93b8\">IT之家 12 月 21 日消息，荣耀官方今日正式开启了对荣耀平板 X10 Note 的预热，新机今日正式亮相。</p><p style=\"text-align: center;\" data-vma",
+          "time": "2026-12-22T04:30:36.000Z",
+          "desc": "<p data-vmark=\"cba5\">IT之家 12 月 22 日消息，当地时间 20 日，据法国财经日报《回声报》报道，法国互助信贷阿凯亚银行遭遇黑客入侵，2.2 亿欧元<span class=\"exch-money-value\">（",
           "section": "tech",
           "kw": []
         }
@@ -248,89 +248,83 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Goodbye, Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic/",
+          "title": "\"I can't give you that tokenizer\"",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 653,
-          "time": "2026-12-20T23:50:36.000Z",
+          "hot": 1472,
+          "time": "2026-12-21T23:34:20.000Z",
           "kw": []
         },
         {
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 326,
-          "time": "2026-12-21T00:41:17.000Z",
-          "kw": [
-            "AI"
-          ]
-        },
-        {
-          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 95,
-          "time": "2026-12-21T01:58:31.000Z",
-          "kw": [
-            "AI"
-          ]
-        },
-        {
-          "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
-          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 36,
-          "time": "2026-12-21T03:14:44.000Z",
+          "hot": 330,
+          "time": "2026-12-22T02:18:16.000Z",
           "kw": []
         },
         {
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "title": "Kimi K3.2 Flash",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 573,
-          "time": "2026-12-20T19:52:05.000Z",
+          "hot": 361,
+          "time": "2026-12-22T02:10:43.000Z",
           "kw": []
         },
         {
-          "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-          "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+          "title": "Sitting Congress members have ties to Anthropic",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 103,
-          "time": "2026-12-21T00:22:16.000Z",
+          "hot": 213,
+          "time": "2026-12-22T03:33:41.000Z",
           "kw": []
         },
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 223,
-          "time": "2026-12-21T01:30:52.000Z",
-          "kw": [
-            "AI"
-          ]
+          "hot": 1100,
+          "time": "2026-12-21T19:36:02.000Z",
+          "kw": []
         },
         {
-          "title": "Ask HN: What are your predictions for 2027?",
-          "url": "https://news.ycombinator.com/item?id=50977627",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 436,
-          "time": "2026-12-20T15:06:01.000Z",
+          "hot": 263,
+          "time": "2026-12-22T00:09:39.000Z",
+          "kw": []
+        },
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 605,
+          "time": "2026-12-21T19:52:37.000Z",
+          "kw": []
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 177,
+          "time": "2026-12-22T02:25:42.000Z",
           "kw": []
         }
       ]
@@ -936,7 +930,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-20T04:07:08.884Z"
+      "updatedAt": "2026-12-21T04:39:42.293Z"
     }
   ],
   "sources": [
@@ -1002,5 +996,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 13
+  "keywordHits": 10
 }
