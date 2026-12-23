@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T05:56:45.799Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T05:17:43.805Z",
+  "date": "2026-12-23",
   "total": 87,
   "sections": [
     {
@@ -8,80 +8,82 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
-          "url": "https://www.ithome.com/1/045/563.htm",
+          "title": "英伟达 NVIDIA App 被曝存严重 Bug：截一张图就可能导致 CPU 高负载和 SSD 大量写入",
+          "url": "https://www.ithome.com/1/046/181.htm",
           "source": "IT之家",
-          "time": "2026-12-22T05:28:05.000Z",
-          "desc": "<p data-vmark=\"a130\">IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。</p><h2 da",
+          "time": "2026-12-23T04:51:06.000Z",
+          "desc": "<p data-vmark=\"03ed\">IT之家 12 月 23 日消息，据外媒 Wccftech 当地时间 12 月 22 日晚报道，英伟达 NVIDIA App 的信息浮窗（Overlay）功能被曝存在一个 Bug，可能导致 CPU ",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "校园 AI 假条陡增，韩国加强管控",
-          "url": "https://www.ithome.com/1/045/562.htm",
+          "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
+          "url": "https://www.ithome.com/1/046/179.htm",
           "source": "IT之家",
-          "time": "2026-12-22T05:19:19.000Z",
-          "desc": "<p data-vmark=\"5b92\">IT之家 12 月 22 日消息，据央视新闻今日援引韩媒报道的韩国教育部 21 日数据，韩国校方发现，<strong>越来越多的学生使用生成式人工智能（AI）伪造医疗证明和其他文件，以获取请假许可<",
+          "time": "2026-12-23T04:24:22.000Z",
+          "desc": "<p data-vmark=\"97a5\">IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元<span class=\"exch-mo",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功",
+          "url": "https://www.ithome.com/1/046/178.htm",
+          "source": "IT之家",
+          "time": "2026-12-23T04:20:42.000Z",
+          "desc": "<p data-vmark=\"e3aa\">IT之家 12 月 23 日消息，美国宇航局（NASA）喷气推进实验室（JPL）当地时间 12 月 22 日宣布，在中断一个多月后，“旅行者 1 号”探测器终于再次向地球传回科学数据。</p><p ",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
+          "url": "https://www.ithome.com/1/046/177.htm",
+          "source": "IT之家",
+          "time": "2026-12-23T04:09:57.000Z",
+          "desc": "<p data-vmark=\"17a0\">IT之家 12 月 23 日消息，根据 OpenAI 官方公告，<strong>GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 ",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "美国三大传统电信运营商选定首个设备直连卫星网络战略合作伙伴 AST SpaceMobile",
-          "url": "https://www.ithome.com/1/045/560.htm",
+          "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
+          "url": "https://www.ithome.com/1/046/176.htm",
           "source": "IT之家",
-          "time": "2026-12-22T05:12:39.000Z",
-          "desc": "<p data-vmark=\"f433\">IT之家 12 月 22 日消息，美国星基蜂窝网络企业 AST SpaceMobile 当地时间 21 日宣布，美国三大传统电信运营商 (AT&amp;T, T-Mobile, Verizon) 合",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "告别龟速拷贝：Linux 7.5 修复 FAT32 写入短板，廉价 U 盘传输提速 2~3 倍",
-          "url": "https://www.ithome.com/1/045/559.htm",
-          "source": "IT之家",
-          "time": "2026-12-22T05:08:10.000Z",
-          "desc": "<p data-vmark=\"dd93\">IT之家 12 月 22 日消息，科技媒体 phoronix 昨日（12 月 21 日）发布博文，报道称 Linux 7.5 内核社区已合并针对 FAT32 的优化，<strong>初步测试结果显示",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
-          "url": "https://www.ithome.com/1/045/558.htm",
-          "source": "IT之家",
-          "time": "2026-12-22T04:48:58.000Z",
-          "desc": "<p data-vmark=\"6cb0\">IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，<strong>他已收到特斯拉发来的",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "手慢无：苹果 Apple 账户充值立享 10% 额外奖励，最高可充 1000 元",
-          "url": "https://www.ithome.com/1/045/557.htm",
-          "source": "IT之家",
-          "time": "2026-12-22T04:46:36.000Z",
-          "desc": "<p data-vmark=\"ab12\">IT之家 12 月 22 日消息，“AppStore 充值卡”公众号今天（12 月 22 日）发布公告，宣布启动新一轮充值优惠活动，<strong>充值 50~1,000 元，可以额外获得 10% ",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "九年三度追投，蔚来与光谷洽谈新能源零部件制造基地项目",
-          "url": "https://www.ithome.com/1/045/556.htm",
-          "source": "IT之家",
-          "time": "2026-12-22T04:37:45.000Z",
-          "desc": "<p data-vmark=\"6aac\">IT之家 12 月 22 日消息，“中国光谷”公众号今天（22 日）上午发文披露，蔚来正与光谷洽谈<strong>新能源零部件制造基地项目</strong>。这是继蔚来能源总部、蔚能之后，蔚来在光谷",
+          "time": "2026-12-23T04:08:06.000Z",
+          "desc": "<p data-vmark=\"343e\">IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品",
           "section": "tech",
           "kw": [
-            "新能源"
+            "AI"
           ]
         },
         {
-          "title": "法国一银行遭黑客入侵，检方初步估算损失达 2.2 亿欧元",
-          "url": "https://www.ithome.com/1/045/554.htm",
+          "title": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器",
+          "url": "https://www.ithome.com/1/046/150.htm",
           "source": "IT之家",
-          "time": "2026-12-22T04:30:36.000Z",
-          "desc": "<p data-vmark=\"cba5\">IT之家 12 月 22 日消息，当地时间 20 日，据法国财经日报《回声报》报道，法国互助信贷阿凯亚银行遭遇黑客入侵，2.2 亿欧元<span class=\"exch-money-value\">（",
+          "time": "2026-12-23T03:50:47.000Z",
+          "desc": "<p data-vmark=\"88f0\">IT之家 12 月 23 日消息，TCL 在其 CES 2027 展前预热中宣布将在一月的消费电子展上带来<strong>全球首款 SQD-Mini LED 显示器</strong>，<strong",
           "section": "tech",
           "kw": []
+        },
+        {
+          "title": "京东上线追觅清仓专题页，宣传“历史最低”",
+          "url": "https://www.ithome.com/1/046/147.htm",
+          "source": "IT之家",
+          "time": "2026-12-23T03:49:26.000Z",
+          "desc": "<p data-vmark=\"b089\">IT之家 12 月 23 日消息，<a href=\"https://www.ithome.com/1/045/808.htm\" target=\"_blank\">京东集团 12 月 22 日发布关于助",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+          "url": "https://www.ithome.com/1/046/146.htm",
+          "source": "IT之家",
+          "time": "2026-12-23T03:46:53.000Z",
+          "desc": "<p data-vmark=\"0818\">IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告，<stro",
+          "section": "tech",
+          "kw": [
+            "AI"
+          ]
         }
       ]
     },
@@ -248,83 +250,87 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "\"I can't give you that tokenizer\"",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "title": "Starship Caught",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 1472,
-          "time": "2026-12-21T23:34:20.000Z",
+          "hot": 1267,
+          "time": "2026-12-22T19:46:26.000Z",
           "kw": []
         },
         {
-          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "title": "Tell HN: Upvote interesting stories on /newest",
+          "url": "https://news.ycombinator.com/item?id=51008888",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 330,
-          "time": "2026-12-22T02:18:16.000Z",
+          "hot": 644,
+          "time": "2026-12-22T16:16:01.000Z",
           "kw": []
         },
         {
-          "title": "Kimi K3.2 Flash",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 361,
-          "time": "2026-12-22T02:10:43.000Z",
+          "hot": 1399,
+          "time": "2026-12-22T15:58:09.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "OpenRouter Introduces \"Verified ZDR\"",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 416,
+          "time": "2026-12-22T20:33:31.000Z",
           "kw": []
         },
         {
-          "title": "Sitting Congress members have ties to Anthropic",
-          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+          "title": "WLBR is born: help us fund GIMP",
+          "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 213,
-          "time": "2026-12-22T03:33:41.000Z",
+          "hot": 16,
+          "time": "2026-12-23T04:20:28.000Z",
           "kw": []
         },
         {
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 1100,
-          "time": "2026-12-21T19:36:02.000Z",
+          "hot": 299,
+          "time": "2026-12-23T00:28:03.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 220,
+          "time": "2026-12-22T22:02:33.000Z",
           "kw": []
         },
         {
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "title": "New York governor vetoes threat to the open web",
+          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 263,
-          "time": "2026-12-22T00:09:39.000Z",
-          "kw": []
-        },
-        {
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "url": "https://commontraces.org/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 605,
-          "time": "2026-12-21T19:52:37.000Z",
-          "kw": []
-        },
-        {
-          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-          "url": "https://news.ycombinator.com/item?id=51000903",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 177,
-          "time": "2026-12-22T02:25:42.000Z",
+          "hot": 380,
+          "time": "2026-12-21T22:11:36.000Z",
           "kw": []
         }
       ]
@@ -930,7 +936,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-21T04:39:42.293Z"
+      "updatedAt": "2026-12-22T05:56:45.799Z"
     }
   ],
   "sources": [
@@ -988,7 +994,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "HTTP 503"
+      "error": "This operation was aborted"
     },
     {
       "id": "hn",
@@ -996,5 +1002,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 10
+  "keywordHits": 13
 }
