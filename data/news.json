@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:17:43.805Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T05:22:21.628Z",
+  "date": "2026-12-24",
   "total": 87,
   "sections": [
     {
@@ -8,78 +8,82 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "英伟达 NVIDIA App 被曝存严重 Bug：截一张图就可能导致 CPU 高负载和 SSD 大量写入",
-          "url": "https://www.ithome.com/1/046/181.htm",
+          "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
+          "url": "https://www.ithome.com/1/046/801.htm",
           "source": "IT之家",
-          "time": "2026-12-23T04:51:06.000Z",
-          "desc": "<p data-vmark=\"03ed\">IT之家 12 月 23 日消息，据外媒 Wccftech 当地时间 12 月 22 日晚报道，英伟达 NVIDIA App 的信息浮窗（Overlay）功能被曝存在一个 Bug，可能导致 CPU ",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "涉嫌违规搭载未成年人，加州提议对 Waymo 罚款 250 万美元",
-          "url": "https://www.ithome.com/1/046/179.htm",
-          "source": "IT之家",
-          "time": "2026-12-23T04:24:22.000Z",
-          "desc": "<p data-vmark=\"97a5\">IT之家 12 月 23 日消息，据路透社报道，当地时间 22 日，美国加州公用事业委员会下属机构提议，对自动驾驶出租车公司 Waymo 罚款 250 万美元<span class=\"exch-mo",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "中断一个多月后 NASA“旅行者 1 号”恢复向地球传回科学数据，45 年前的旧文档立功",
-          "url": "https://www.ithome.com/1/046/178.htm",
-          "source": "IT之家",
-          "time": "2026-12-23T04:20:42.000Z",
-          "desc": "<p data-vmark=\"e3aa\">IT之家 12 月 23 日消息，美国宇航局（NASA）喷气推进实验室（JPL）当地时间 12 月 22 日宣布，在中断一个多月后，“旅行者 1 号”探测器终于再次向地球传回科学数据。</p><p ",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "上线 167 天：OpenAI GPT-5.6 Sol / Terra AI 北京时间明日退役",
-          "url": "https://www.ithome.com/1/046/177.htm",
-          "source": "IT之家",
-          "time": "2026-12-23T04:09:57.000Z",
-          "desc": "<p data-vmark=\"17a0\">IT之家 12 月 23 日消息，根据 OpenAI 官方公告，<strong>GPT-5.6 Sol 和 GPT-5.6 Terra 两款 AI 模型将于太平洋时间 12 月 23 日上午 10 ",
+          "time": "2026-12-24T04:54:02.000Z",
+          "desc": "<p data-vmark=\"fa36\">IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "AI 制药从虚拟细胞走向真实药物：西湖大学用阿里 AI 研发帕金森新药并获 FDA 人体试验许可",
-          "url": "https://www.ithome.com/1/046/176.htm",
+          "title": "腾讯混元发布 Hy4.1 flash 模型：相比 Hy4 flash 提速 25%，价格不变",
+          "url": "https://www.ithome.com/1/046/799.htm",
           "source": "IT之家",
-          "time": "2026-12-23T04:08:06.000Z",
-          "desc": "<p data-vmark=\"343e\">IT之家 12 月 23 日消息，阿里达摩院今天（23 日）上午通过公众号宣布，西湖大学刘晓东团队基于与阿里达摩院共同开发的虚拟干细胞 AI 模型“启元”，研制出帕金森病干细胞新药，获得美国食品药品",
+          "time": "2026-12-24T04:49:39.000Z",
+          "desc": "<p data-vmark=\"4bd5\">IT之家 12 月 24 日消息，腾讯混元今天（24 日）宣布正式发布并开源 Hy4.1 flash 模型，主打“更快，更强，价格不变”。该模型重点改进<strong>日常工作、前端编程、电脑操作等",
+          "section": "tech",
+          "kw": []
+        },
+        {
+          "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
+          "url": "https://www.ithome.com/1/046/798.htm",
+          "source": "IT之家",
+          "time": "2026-12-24T04:41:16.000Z",
+          "desc": "<p data-vmark=\"5076\">IT之家 12 月 24 日消息，据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现，<strong>",
           "section": "tech",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "TCL 将在 CES 2027 展示全球首款 SQD-Mini LED 显示器",
-          "url": "https://www.ithome.com/1/046/150.htm",
+          "title": "小米子公司 7.79 亿港元入股中创新航：集团总持股比例升至约 5.71%，联合打造龙甲电池",
+          "url": "https://www.ithome.com/1/046/797.htm",
           "source": "IT之家",
-          "time": "2026-12-23T03:50:47.000Z",
-          "desc": "<p data-vmark=\"88f0\">IT之家 12 月 23 日消息，TCL 在其 CES 2027 展前预热中宣布将在一月的消费电子展上带来<strong>全球首款 SQD-Mini LED 显示器</strong>，<strong",
+          "time": "2026-12-24T04:36:25.000Z",
+          "desc": "<p data-vmark=\"957a\">IT之家 12 月 24 日消息，中创新航今日在港交所发布公告，同意以每股 10.55 港元的认购价向小米子公司 Green Better Limited 配发及发行 7380 万股新 H 股，<s",
+          "section": "tech",
+          "kw": [
+            "电池"
+          ]
+        },
+        {
+          "title": "网络安全警告引发加拿大民众恐慌，银行 ATM 小额现钞一度被取空",
+          "url": "https://www.ithome.com/1/046/796.htm",
+          "source": "IT之家",
+          "time": "2026-12-24T04:35:26.000Z",
+          "desc": "<p data-vmark=\"c8dc\">IT之家 12 月 24 日消息，加拿大联邦政府日前发出警告称，网络攻击可能扰乱日常生活；存款保险机构又称，网络诈骗造成的损失不予赔付。</p><p data-vmark=\"1381\">当地时间 2",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "京东上线追觅清仓专题页，宣传“历史最低”",
-          "url": "https://www.ithome.com/1/046/147.htm",
+          "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+          "url": "https://www.ithome.com/1/046/795.htm",
           "source": "IT之家",
-          "time": "2026-12-23T03:49:26.000Z",
-          "desc": "<p data-vmark=\"b089\">IT之家 12 月 23 日消息，<a href=\"https://www.ithome.com/1/045/808.htm\" target=\"_blank\">京东集团 12 月 22 日发布关于助",
+          "time": "2026-12-24T04:14:28.000Z",
+          "desc": "<p data-vmark=\"de4a\">IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。</p><p data-vmark=\"f069\" sty",
+          "section": "tech",
+          "kw": [
+            "人工智能"
+          ]
+        },
+        {
+          "title": "高仿 Win11 桌面环境 Atmos 登场：体积缩小 85%、内存占用暴降 65%",
+          "url": "https://www.ithome.com/1/046/794.htm",
+          "source": "IT之家",
+          "time": "2026-12-24T04:11:14.000Z",
+          "desc": "<p data-vmark=\"5862\">IT之家 12 月 24 日消息，科技媒体 NeoWin 昨日（12 月 23 日）发布博文，介绍名为 Atmos 的仿 Windows 桌面环境，<strong>相比较 Windows 11 系统",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
-          "url": "https://www.ithome.com/1/046/146.htm",
+          "title": "海外大厂如何“管好”AI 智能体？领英“只读不改”，DoorDash“严格评测”",
+          "url": "https://www.ithome.com/1/046/788.htm",
           "source": "IT之家",
-          "time": "2026-12-23T03:46:53.000Z",
-          "desc": "<p data-vmark=\"0818\">IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告，<stro",
+          "time": "2026-12-24T04:06:35.000Z",
+          "desc": "<p data-vmark=\"df60\">IT之家 12 月 24 日消息，当地时间 23 日，据《The Register》报道，在纽约 QCon AI 大会上，领英、<span class=\"link-text-start-with-h",
           "section": "tech",
           "kw": [
             "AI"
@@ -250,87 +254,85 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Starship Caught",
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "title": "A sonnet for another machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 1267,
-          "time": "2026-12-22T19:46:26.000Z",
+          "hot": 246,
+          "time": "2026-12-24T02:13:48.000Z",
           "kw": []
         },
         {
-          "title": "Tell HN: Upvote interesting stories on /newest",
-          "url": "https://news.ycombinator.com/item?id=51008888",
+          "title": "We are entering the software singularity",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 644,
-          "time": "2026-12-22T16:16:01.000Z",
+          "hot": 547,
+          "time": "2026-12-22T00:22:44.000Z",
           "kw": []
         },
         {
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "url": "https://mistral.ai/news/mistral-discovery/",
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 1399,
-          "time": "2026-12-22T15:58:09.000Z",
+          "hot": 994,
+          "time": "2026-12-23T17:13:48.000Z",
+          "kw": []
+        },
+        {
+          "title": "The PalmPilot was a software wonderland–no app store required",
+          "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 65,
+          "time": "2026-12-22T17:40:08.000Z",
+          "kw": []
+        },
+        {
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 343,
+          "time": "2026-12-23T23:53:32.000Z",
+          "kw": []
+        },
+        {
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 204,
+          "time": "2026-12-23T23:51:07.000Z",
+          "kw": []
+        },
+        {
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 391,
+          "time": "2026-12-23T17:46:50.000Z",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "OpenRouter Introduces \"Verified ZDR\"",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 416,
-          "time": "2026-12-22T20:33:31.000Z",
-          "kw": []
-        },
-        {
-          "title": "WLBR is born: help us fund GIMP",
-          "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 16,
-          "time": "2026-12-23T04:20:28.000Z",
-          "kw": []
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 299,
-          "time": "2026-12-23T00:28:03.000Z",
-          "kw": [
-            "AI"
-          ]
-        },
-        {
-          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-          "url": "https://mistral.ai/pricing/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 220,
-          "time": "2026-12-22T22:02:33.000Z",
-          "kw": []
-        },
-        {
-          "title": "New York governor vetoes threat to the open web",
-          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 380,
-          "time": "2026-12-21T22:11:36.000Z",
+          "hot": 165,
+          "time": "2026-12-23T21:18:15.000Z",
           "kw": []
         }
       ]
@@ -936,7 +938,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-22T05:56:45.799Z"
+      "updatedAt": "2026-12-23T05:17:43.805Z"
     }
   ],
   "sources": [
@@ -994,7 +996,7 @@
       "id": "feed:华尔街见闻",
       "ok": false,
       "count": 0,
-      "error": "This operation was aborted"
+      "error": "HTTP 503"
     },
     {
       "id": "hn",
@@ -1002,5 +1004,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 13
+  "keywordHits": 14
 }
