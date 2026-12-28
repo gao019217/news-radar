@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T04:52:53.031Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T05:19:50.665Z",
+  "date": "2026-12-28",
   "total": 87,
   "sections": [
     {
@@ -8,74 +8,78 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
-          "url": "https://www.ithome.com/1/048/100.htm",
+          "title": "荣耀阔折叠手机电池入网：额定值 6940mAh，消息称新机发布档期为 2-3 月",
+          "url": "https://www.ithome.com/1/048/404.htm",
           "source": "IT之家",
-          "time": "2026-12-27T04:27:16.000Z",
-          "desc": "<p data-vmark=\"13fb\">IT之家 12 月 27 日消息，分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面",
+          "time": "2026-12-28T05:06:19.000Z",
+          "desc": "<p data-vmark=\"39aa\">IT之家 12 月 28 日消息，博主 @数码闲聊站 今日发文称，荣耀阔折叠手机的电池已经入网，<strong>额定值 4790+2150=6940mAh</strong>，典型值超 7000mAh",
+          "section": "tech",
+          "kw": [
+            "电池"
+          ]
+        },
+        {
+          "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
+          "url": "https://www.ithome.com/1/048/403.htm",
+          "source": "IT之家",
+          "time": "2026-12-28T05:05:12.000Z",
+          "desc": "<p data-vmark=\"a4ad\">IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《<a target=\"_blank\" href=\"https://www.ithome.com/",
+          "section": "tech",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器现身零售商，售价 558 英镑",
+          "url": "https://www.ithome.com/1/048/401.htm",
+          "source": "IT之家",
+          "time": "2026-12-28T04:34:26.000Z",
+          "desc": "<p data-vmark=\"4552\">IT之家 12 月 28 日消息，据 X 平台消息人士 @momomo_us 今日发现，英国零售商 LambdaTek 已上架英特尔酷睿 Ultra 9 4970K BFC 和酷睿 Ultra 7 ",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "吉利星座一期规划 72 颗卫星全部部署完成，有能力向全球用户提供通信服务",
-          "url": "https://www.ithome.com/1/048/098.htm",
+          "title": "终结 22 年历史：本田 12 月 31 日正式退出韩国汽车市场，今年一季度销量仅 211 台",
+          "url": "https://www.ithome.com/1/048/400.htm",
           "source": "IT之家",
-          "time": "2026-12-27T04:08:08.000Z",
-          "desc": "<p data-vmark=\"f8f8\">IT之家 12 月 27 日消息，北京时间 2026 年 12 月 27 日 8 时 51 分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，<a target=\"_blank\" hr",
+          "time": "2026-12-28T04:17:55.000Z",
+          "desc": "<p data-vmark=\"a70d\">IT之家 12 月 28 日消息，据《韩国经济》报道，本田将于 12 月 31 日正式终止在韩国的汽车销售业务，为长达 22 年的四轮车销售历史画上句号。</p><p data-vmark=\"2c9",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "优必选工业人形机器人累计下线破 5000 台：从第 1000 台到第 5000 台，恰好一年",
-          "url": "https://www.ithome.com/1/048/097.htm",
+          "title": "麻雀虽小五脏俱全：消息称联想 moto razr X 手机折叠态也支持微信平板登录",
+          "url": "https://www.ithome.com/1/048/399.htm",
           "source": "IT之家",
-          "time": "2026-12-27T04:01:00.000Z",
-          "desc": "<p data-vmark=\"c687\">IT之家 12 月 27 日消息，优必选工业人形机器人昨日累计下线突破 5000 台。<strong>从第 1000 台到第 5000 台，恰好一年</strong>。</p><p style=\"t",
+          "time": "2026-12-28T04:17:47.000Z",
+          "desc": "<p data-vmark=\"8981\">IT之家 12 月 28 日消息，摩托罗拉首款阔折叠手机 —— moto razr X 已官宣将于 1 月 7 日开售。官方放出的预告称，这款新机将拥有“能一手把握的‘阔’”。</p><p styl",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "比亚迪天神之眼 C 搭载车辆超 300 万辆，消息称该系统将迎智驾体验 OTA 大升级",
-          "url": "https://www.ithome.com/1/048/078.htm",
+          "title": "某厂母系骁龙 8E6 大屏旗舰曝光：双 2 亿影像、暂定 2027Q2，预计为小米 18 Max",
+          "url": "https://www.ithome.com/1/048/398.htm",
           "source": "IT之家",
-          "time": "2026-12-27T03:53:20.000Z",
-          "desc": "<p data-vmark=\"0403\">IT之家 12 月 27 日消息，本月 25 日上午，比亚迪汽车宣布，比亚迪智能化发布会将于 12 月 27 日 19 时正式举行，届时将带来“智能化技术的焕新与进化”，更将“超越期待”。</p><",
+          "time": "2026-12-28T04:17:25.000Z",
+          "desc": "<p data-vmark=\"e71a\">IT之家 12 月 28 日消息，博主 @数码闲聊站 今天在微博发文称，某厂母系骁龙 8E6 大屏旗舰，目前工程机影像参数为双 2 亿，200Mp 1/1.28 英寸超大底主摄、200Mp 1/1.",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "蔚来副总裁马麟点名部分博主针对全新 ET5T“贼喊捉贼、祸水东引、借刀杀人”：越界的，会依法依规寻求处理",
-          "url": "https://www.ithome.com/1/048/045.htm",
+          "title": "提供收费荐股非法服务，广东证监局查处两名无资质财经大 V 网红",
+          "url": "https://www.ithome.com/1/048/396.htm",
           "source": "IT之家",
-          "time": "2026-12-27T03:43:47.000Z",
-          "desc": "<p data-vmark=\"3d39\">IT之家 12 月 27 日消息，上海蔚来汽车有限公司副总裁、品牌与传播资深专家马麟今日在微博发文，点名部分博主针对全新 ET5T 车型“贼喊捉贼、祸水东引、借刀杀人”，称“越界的，会依法依规寻求处",
+          "time": "2026-12-28T04:11:15.000Z",
+          "desc": "<p data-vmark=\"2244\">IT之家 12 月 28 日消息，据央视财经公众号，广东证监局近日接连查处两名财经网红，指两人在不具备证券投资咨询从业资格的情况下，<strong>通过社交媒体吸引投资者，之后向他们提供收费荐股服务",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "奕境 X9 首批纯电版试驾车官宣到店：覆盖全国 55 城，标配华为乾崑智驾 ADS 5",
-          "url": "https://www.ithome.com/1/048/044.htm",
+          "title": "89 元：小米推出米家电动清洁刷，配备 6 款磁吸可替换刷头",
+          "url": "https://www.ithome.com/1/048/378.htm",
           "source": "IT之家",
-          "time": "2026-12-27T03:34:50.000Z",
-          "desc": "<p data-vmark=\"00c8\">IT之家 12 月 27 日消息，奕境汽车官方今日宣布，<strong>奕境 X9 首批纯电版试驾车到店</strong>，覆盖全国 55 城、76 家门店。</p><p style=\"text-a",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "谷歌 Antigravity 开放云端部署，所有用户可直接发布应用",
-          "url": "https://www.ithome.com/1/048/042.htm",
-          "source": "IT之家",
-          "time": "2026-12-27T03:32:56.000Z",
-          "desc": "<p data-vmark=\"86a7\">IT之家 12 月 27 日消息，谷歌 Antigravity 负责人瓦伦 · 莫汉（Varun Mohan）今日在 X 平台发文称，所有 Antigravity 用户现可直接从 Google Cl",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "支持裸眼 3D、能跑上 30 帧：第三方开发者将《GTA：圣安地列斯》移植至任天堂 New 3DS 系列掌机",
-          "url": "https://www.ithome.com/1/048/041.htm",
-          "source": "IT之家",
-          "time": "2026-12-27T03:31:25.000Z",
-          "desc": "<p data-vmark=\"66a4\">IT之家 12 月 27 日消息，开发者 haritos90 现已成功将 PC 版《GTA：圣安地列斯》移植到任天堂新 3DS 平台，支持 New Nintendo 3DS、New Nintendo",
+          "time": "2026-12-28T04:00:06.000Z",
+          "desc": "<p data-vmark=\"831b\">IT之家 12 月 28 日消息，小米米家电动清洁刷近日推出，新品现已在有品平台上架，<strong>定价 89 元</strong>，1 月 4 日开启众筹。（商品页：<a href=\"https",
           "section": "tech",
           "kw": []
         }
@@ -244,85 +248,85 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "title": "M4 Max on Linux: up to 2.8× the battery life",
+          "url": "https://axxzywastaken.github.io/aurora-feed/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 887,
-          "time": "2026-12-26T16:19:19.000Z",
+          "hot": 300,
+          "time": "2026-12-28T00:56:44.000Z",
+          "kw": []
+        },
+        {
+          "title": "Writing Leads to Thinking",
+          "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 87,
+          "time": "2026-12-28T02:59:06.000Z",
+          "kw": []
+        },
+        {
+          "title": "Pulling up the ladder, locking down the future",
+          "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 1266,
+          "time": "2026-12-27T15:02:38.000Z",
+          "kw": []
+        },
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 596,
+          "time": "2026-12-28T02:32:15.000Z",
+          "kw": []
+        },
+        {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "url": "https://status.ansible.community",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 106,
+          "time": "2026-12-28T00:46:43.000Z",
+          "kw": []
+        },
+        {
+          "title": "Ask HN: What are you building in your Christmas holidays?",
+          "url": "https://news.ycombinator.com/item?id=51080177",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 47,
+          "time": "2026-12-28T01:14:56.000Z",
+          "kw": []
+        },
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 80,
+          "time": "2026-12-28T00:19:36.000Z",
           "kw": [
             "AI"
           ]
         },
         {
-          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-          "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "url": "https://it.arizona.edu/incident",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 98,
-          "time": "2026-12-26T20:01:22.000Z",
-          "kw": []
-        },
-        {
-          "title": "Tell HN: Everyone is building something and no one is using anything",
-          "url": "https://news.ycombinator.com/item?id=51061881",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 1490,
-          "time": "2026-12-26T15:10:46.000Z",
-          "kw": []
-        },
-        {
-          "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
-          "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 29,
-          "time": "2026-12-27T02:28:47.000Z",
-          "kw": []
-        },
-        {
-          "title": "Show HN: An ESP32 Car Gauge",
-          "url": "https://github.com/zhengnanli/round-gauge",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 29,
-          "time": "2026-12-27T02:35:48.000Z",
-          "kw": []
-        },
-        {
-          "title": "Dither is a programming language for creative coding",
-          "url": "https://dither-lang.netlify.app/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 9,
-          "time": "2026-12-27T03:57:34.000Z",
-          "kw": []
-        },
-        {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "url": "https://ukpirateradio.co.uk/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 157,
-          "time": "2026-12-26T20:44:20.000Z",
-          "kw": []
-        },
-        {
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 140,
-          "time": "2026-12-26T21:18:28.000Z",
+          "hot": 16,
+          "time": "2026-12-28T03:45:35.000Z",
           "kw": []
         }
       ]
@@ -928,7 +932,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-26T05:03:33.026Z"
+      "updatedAt": "2026-12-27T04:52:53.031Z"
     }
   ],
   "sources": [
@@ -994,5 +998,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 9
+  "keywordHits": 11
 }
