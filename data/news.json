@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T05:53:11.981Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T05:21:06.810Z",
+  "date": "2027-01-02",
   "total": 95,
   "sections": [
     {
@@ -8,70 +8,74 @@
       "name": "科技与产业",
       "items": [
         {
-          "title": "上汽通用五菱 2026 年全球销量超 157 万台，海外年销大涨 56%",
-          "url": "https://www.ithome.com/1/050/747.htm",
+          "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+          "url": "https://www.ithome.com/1/050/936.htm",
           "source": "IT之家",
-          "time": "2027-01-01T05:26:51.000Z",
-          "desc": "<p data-vmark=\"7d49\">IT之家 1 月 1 日消息，今天（1 日）午间，上汽通用五菱公布了 2026 年的销量成绩，IT之家汇总如下：</p><ul class=\" list-paddingleft-2\"><li><p ",
+          "time": "2027-01-02T04:53:11.000Z",
+          "desc": "<p data-vmark=\"b21c\">IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称<strong>用户仅需口述就能借助这款",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "商务部：坚决反对美 2026 年网联汽车安全法案，将适时公布反制措施",
-          "url": "https://www.ithome.com/1/050/744.htm",
+          "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+          "url": "https://www.ithome.com/1/050/935.htm",
           "source": "IT之家",
-          "time": "2027-01-01T05:24:25.000Z",
-          "desc": "<p data-vmark=\"e8c9\">IT之家 1 月 1 日消息，据央视新闻今日报道，商务部新闻发言人就美《2026 年网联汽车安全法案》成法答记者问。</p><p data-vmark=\"6b5f\">问：美东时间 12 月 31 日",
+          "time": "2027-01-02T04:40:45.000Z",
+          "desc": "<p data-vmark=\"8a7a\">IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至<stron",
+          "section": "tech",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "#畅聊# 2027 绝不鸽，做不到是狗 ✊😂",
+          "url": "https://www.ithome.com/1/050/933.htm",
+          "source": "IT之家",
+          "time": "2027-01-02T04:31:42.000Z",
+          "desc": "<p data-vmark=\"f994\">原文地址：《<a href=\"https://quan.ithome.com/content/sharedetail?id=943211\" target=\"_blank\">刺客的动态</a>》。</",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
-          "url": "https://www.ithome.com/1/050/743.htm",
+          "title": "北汽集团 2026 年自主品牌销量超 117 万辆，乘用车超 47 万辆同比增长 16.4%",
+          "url": "https://www.ithome.com/1/050/932.htm",
           "source": "IT之家",
-          "time": "2027-01-01T05:19:47.000Z",
-          "desc": "<p data-vmark=\"56ca\">IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后，<strong>OpenAI 公司就被爆出偷传本地代码行为。</strong></p><p style=\"tex",
+          "time": "2027-01-02T04:31:25.000Z",
+          "desc": "<p data-vmark=\"f76e\">IT之家 1 月 2 日消息，北汽集团今日宣布，北汽集团 2026 年自主品牌（IT之家注：享界、北汽极狐、北京越野、北汽福田、北京重卡）<strong>销量超 117 万辆，占比超过七成</str",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
-          "url": "https://www.ithome.com/1/050/742.htm",
+          "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+          "url": "https://www.ithome.com/1/050/931.htm",
           "source": "IT之家",
-          "time": "2027-01-01T05:17:07.000Z",
-          "desc": "<p data-vmark=\"b35e\">IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。<strong>此类",
+          "time": "2027-01-02T04:05:36.000Z",
+          "desc": "<p data-vmark=\"5d63\">IT之家 1 月 2 日消息，央视新闻今日首次公开了龙芯 3B6600，<strong>用十几纳米工艺做到了英特尔、AMD 七纳米到三纳米芯片的性能</strong>，生产设备绝大多数是国产。</p",
+          "section": "tech",
+          "kw": [
+            "芯片"
+          ]
+        },
+        {
+          "title": "线上业务被迫停摆、10 亿澳元销售额飞了！澳超市巨头伍尔沃思公布网络攻击损失",
+          "url": "https://www.ithome.com/1/050/930.htm",
+          "source": "IT之家",
+          "time": "2027-01-02T03:59:14.000Z",
+          "desc": "<p data-vmark=\"8f99\">IT之家 1 月 2 日消息，据英国 BBC 报道，澳大利亚零售巨头伍尔沃思披露，受网络攻击影响，旗下线上业务被迫停摆，<strong>去年 12 月损失高达 10 亿澳元</strong><spa",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "极狐汽车 2026 年交付超 23 万辆，同比增长 60.26%",
-          "url": "https://www.ithome.com/1/050/740.htm",
+          "title": "从国外系统到国产自研，中国航信自主可控离港平台在北京首都机场启用",
+          "url": "https://www.ithome.com/1/050/929.htm",
           "source": "IT之家",
-          "time": "2027-01-01T05:09:25.000Z",
-          "desc": "<p data-vmark=\"4783\">IT之家 1 月 1 日消息，极狐汽车今日官宣，2026 年极狐汽车全年交付达 230,232 辆，<strong>同比增长 60.26%</strong>，增速位列主流新能源品牌 TOP2。</p",
+          "time": "2027-01-02T03:55:12.000Z",
+          "desc": "<p data-vmark=\"7b61\">IT之家 1 月 2 日消息，据中国民航报，2027 年 1 月 1 日零时，中国航信配合北京首都国际机场将全部 40 家国内、地区及国际航空公司使用的离港平台<strong>从原国外系统平稳切换至",
           "section": "tech",
           "kw": []
         },
         {
-          "title": "2999 → 2369 元：苹果 Apple Watch S12 手表京东自营再补 3 天",
-          "url": "https://www.ithome.com/1/050/739.htm",
-          "source": "IT之家",
-          "time": "2027-01-01T04:59:15.000Z",
-          "desc": "<p data-vmark=\"2ea8\">苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。</p><p data-vmark=\"",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "“最像人的机械手”：特斯拉第三代“擎天柱”机器人秀拧螺栓绝活，灵巧手部动作刷屏",
-          "url": "https://www.ithome.com/1/050/738.htm",
-          "source": "IT之家",
-          "time": "2027-01-01T04:57:46.000Z",
-          "desc": "<p data-vmark=\"e3bb\">IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克（Elon Musk）旗下特斯拉公司于美国当地时间 2026 年 12 月 31 日发布视频，首次展示了第三代擎天柱（Optimus Gen 3",
-          "section": "tech",
-          "kw": []
-        },
-        {
-          "title": "2026 年全年及 12 月汽车销量 / 交付汇总：蔚来超 40 万辆创历史新高（实时更新）",
+          "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）",
           "url": "https://www.ithome.com/1/050/695.htm",
           "source": "IT之家",
           "time": "2027-01-01T01:32:06.000Z",
@@ -164,74 +168,74 @@
       "name": "财政与财经",
       "items": [
         {
-          "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
-          "url": "https://wallstreetcn.com/livenews/3224595",
+          "title": "伊朗最高安全官员称史无前例重击敌人",
+          "url": "https://wallstreetcn.com/livenews/3224814",
           "source": "华尔街见闻",
-          "time": "2027-01-01T05:35:07.000Z",
-          "desc": "<p>中国汽车工业协会发布声明表示，坚决反对美国《2026年网联汽车安全法案》签署成法，坚决支持中国政府采取必要措施，维护中国汽车产业合法权益，呼吁国际同仁深化沟通协作，共同维护全球汽车产业链供应链安全稳定。（新华社）</p>",
+          "time": "2027-01-02T05:11:19.000Z",
+          "desc": "<p>伊朗最高国家安全委员会秘书雷扎伊今天（1月2日）表示，伊朗将给敌人以史无前例的沉重打击。雷扎伊强调，在当前形势下，维护团结和凝聚力是最重要的任务。 (CCTV国际时讯）</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "黑客加紧开发漏洞利用工具，研究人员警告全球3.5亿部iPhone恐面临安全威胁",
-          "url": "https://wallstreetcn.com/livenews/3224594",
+          "title": "以军开始对伊朗军事设施发动新一轮打击",
+          "url": "https://wallstreetcn.com/livenews/3224813",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:51:45.000Z",
-          "desc": "<p>当地时间12月31日，移动安全公司iVerify和浏览器安全公司Report URI的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部iPhone的安全或将受到威胁。两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试将",
+          "time": "2027-01-02T05:09:50.000Z",
+          "desc": "<p>以色列国防军2日早间称，以军已开始对伊朗弹道导弹阵地和防空系统发动新一轮打击。（新华社）</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "特朗普跨年夜称和中国关系非常好",
-          "url": "https://wallstreetcn.com/livenews/3224593",
+          "title": "【伊朗革命卫队说禁止油轮停靠海湾和阿曼湾港口】伊朗塔斯尼姆通讯社2日援引伊朗伊斯兰革命卫队的声明报道说，自当地时间2日17时起，禁止油轮停靠海湾和阿曼湾港...",
+          "url": "https://wallstreetcn.com/livenews/3224812",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:47:24.000Z",
-          "desc": "<p>当地时间2026年12月31日晚间，美国总统特朗普出席佛罗里达州棕榈滩海湖庄园跨年夜晚宴时就中美关系表态。 特朗普称：“目前，我们与中国的关系非常好，而且我们将继续保持这种良好关系。” 特朗普还表示：“美中关系取得了很大进展，我期待发",
+          "time": "2027-01-02T05:07:14.000Z",
+          "desc": "<p>【伊朗革命卫队说禁止油轮停靠海湾和阿曼湾港口】伊朗塔斯尼姆通讯社2日援引伊朗伊斯兰革命卫队的声明报道说，自当地时间2日17时起，禁止油轮停靠海湾和阿曼湾港口。（新华社）</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "澳门12月幸运博彩毛收入同比下降4.2%，预估为-7.7%。 澳门1-12月份幸运博彩毛收入同比增长0.1%。",
-          "url": "https://wallstreetcn.com/livenews/3224592",
+          "title": "美以袭击造成伊朗胡齐斯坦省1死5伤",
+          "url": "https://wallstreetcn.com/livenews/3224811",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:46:04.000Z",
-          "desc": "<p>澳门12月幸运博彩毛收入同比下降4.2%，预估为-7.7%。</p> <p>澳门1-12月份幸运博彩毛收入同比增长0.1%。</p>",
+          "time": "2027-01-02T04:56:11.000Z",
+          "desc": "<p>伊朗媒体2日援引伊朗西南部胡齐斯坦省安全与执法部门副主管的话报道，美国和以色列对该省发动的袭击已造成1人死亡、5人受伤。（新华社）</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "蔚来汽车12月交付量35,581辆，环比增长3.7%",
-          "url": "https://wallstreetcn.com/livenews/3224591",
+          "title": "据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。",
+          "url": "https://wallstreetcn.com/livenews/3224810",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:33:06.000Z",
-          "desc": "<p>蔚来汽车：2026年12月，公司共交付35,581辆汽车。具体交付情况为：蔚来品牌交付17,280辆，乐道品牌交付7,401辆，萤火虫品牌交付10,900辆。2026年第四季度，公司共交付104,150辆汽车。2026年全年总交付量达",
+          "time": "2027-01-02T04:55:09.000Z",
+          "desc": "<p>据伊朗迈赫尔通讯社：伊朗最高国家安全委员会秘书致伊朗民众的视频讲话将于几分钟后发布。</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "极氪2026年交付超38万辆，同比增长70.4%",
-          "url": "https://wallstreetcn.com/livenews/3224590",
+          "title": "美据报准备再袭古巴",
+          "url": "https://wallstreetcn.com/livenews/3224809",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:17:17.000Z",
-          "desc": "<p>2027年1月1日，极氪公布2026年销量数据，全年交付381,927辆，同比增长70.4%，年度目标达成率127.3%。2026年全年，极氪全球平均客单价超43.5万元；全年海外销量超12万辆，位居中国高端汽车出口第一。有业内人士预",
+          "time": "2027-01-02T04:54:12.000Z",
+          "desc": "<p>据美国《华尔街日报》报道，美国已为对古巴进行新的打击做好准备，美军已开始部署攻击性武器。 (CCTV国际时讯)</p>",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "北京链家研究院：2026年北京二手住宅网签量同比增长4%，年度交易规模为近五年新高",
-          "url": "https://wallstreetcn.com/livenews/3224589",
+          "title": "战事还有可能进一步扩大，中国驻沙特大使馆发布安全提醒",
+          "url": "https://wallstreetcn.com/livenews/3224808",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:08:06.000Z",
-          "desc": "<p>北京链家研究院根据北京市住建委官网数据统计，2026年12月北京市二手住宅网签量为15524套，同比下降9.7%，环比增长3.9%。2026年北京市二手住宅网签量约18.1万套，与2025年相比增长4.0%，<strong>年度交易规",
+          "time": "2027-01-02T04:43:33.000Z",
+          "desc": "<p>2027年1月2日凌晨，美国和以色列再次对伊朗发动大规模军事行动，伊朗誓言报复。目前中东多国已受战事波及，一些国家关闭领空。沙特宣布拦截了数枚伊朗导弹，多地发布防空警报。美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，",
           "section": "finance",
           "kw": []
         },
         {
-          "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
-          "url": "https://wallstreetcn.com/livenews/3224588",
+          "title": "比亚迪开年给经销商发近10亿红包",
+          "url": "https://wallstreetcn.com/livenews/3224807",
           "source": "华尔街见闻",
-          "time": "2027-01-01T04:01:17.000Z",
-          "desc": "<p>问：美东时间12月31日，白宫网站发布新闻稿，宣布美国总统特朗普已于12月30日签署《2026年网联汽车安全法案》，请问中方对此有何评论？</p> <p>答：我们注意到有关情况。此前中方已多次充分表达对该法案的严正立场。中方重申，美方",
+          "time": "2027-01-02T04:42:30.000Z",
+          "desc": "<p>1月2日，比亚迪集团品牌及公关处总经理李云飞发文称，2027开年第一天，比亚迪举办了首场线上会议，比亚迪董事长王传福现场向全国经销商发了近10亿元红包，有近400名主要经销商参会。</p>",
           "section": "finance",
           "kw": []
         },
@@ -316,83 +320,85 @@
       "name": "海外技术热点",
       "items": [
         {
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 737,
-          "time": "2026-12-31T18:35:42.000Z",
+          "hot": 242,
+          "time": "2027-01-02T02:42:33.000Z",
           "kw": []
         },
         {
-          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-          "url": "https://thelastshelf.org/",
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 135,
-          "time": "2026-12-31T19:19:02.000Z",
+          "hot": 416,
+          "time": "2027-01-01T14:12:19.000Z",
+          "kw": [
+            "AI"
+          ]
+        },
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "source": "Hacker News",
+          "platform": "HN",
+          "rank": 0,
+          "hot": 128,
+          "time": "2027-01-02T01:14:47.000Z",
           "kw": []
         },
         {
-          "title": "The Joy of Kintsugi",
-          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 25,
-          "time": "2027-01-01T04:28:53.000Z",
+          "hot": 749,
+          "time": "2027-01-01T17:06:58.000Z",
           "kw": []
         },
         {
-          "title": "Squid reveal a different evolutionary route to complex nervous systems",
-          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://ghost.hack.build",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 39,
-          "time": "2026-12-31T21:37:17.000Z",
+          "hot": 24,
+          "time": "2027-01-02T04:13:42.000Z",
           "kw": []
         },
         {
-          "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-          "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+          "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 41,
-          "time": "2026-12-31T14:36:05.000Z",
+          "hot": 202,
+          "time": "2027-01-01T13:29:19.000Z",
           "kw": []
         },
         {
-          "title": "Bliss lies on the other side of boredom",
-          "url": "https://www.henrikkarlsson.xyz/p/boredom",
+          "title": "Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 36,
-          "time": "2026-12-31T18:36:08.000Z",
+          "hot": 182,
+          "time": "2026-12-28T19:09:21.000Z",
           "kw": []
         },
         {
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
           "source": "Hacker News",
           "platform": "HN",
           "rank": 0,
-          "hot": 792,
-          "time": "2026-12-31T16:22:24.000Z",
-          "kw": []
-        },
-        {
-          "title": "TinyGo on a Macintosh Plus",
-          "url": "https://dave.cheney.net/tinygo-m68k/",
-          "source": "Hacker News",
-          "platform": "HN",
-          "rank": 0,
-          "hot": 14,
-          "time": "2026-12-30T20:44:14.000Z",
+          "hot": 194,
+          "time": "2027-01-01T20:14:16.000Z",
           "kw": []
         }
       ]
@@ -998,7 +1004,7 @@
         }
       ],
       "stale": true,
-      "updatedAt": "2026-12-31T05:32:09.602Z"
+      "updatedAt": "2027-01-01T05:53:11.981Z"
     }
   ],
   "sources": [
@@ -1063,5 +1069,5 @@
       "count": 8
     }
   ],
-  "keywordHits": 8
+  "keywordHits": 11
 }
